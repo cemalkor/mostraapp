@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostra kullanım kılavuzu: adım adım, ekran görüntüleriyle</title>
+<meta name="description" content="Mostra'yı sahada nasıl kullanacağınızı adım adım anlatan kılavuz: nokta, çizgi ve alan çizimi, doğrultu/eğim ölçümü, rota kaydı, çevrimdışı harita, koordinatlar, içe ve dışa aktarma, yedekleme.">
+<meta name="theme-color" content="#00403a">
+<link rel="canonical" href="https://mostraapp.com/kilavuz/">
+<link rel="alternate" hreflang="tr" href="https://mostraapp.com/kilavuz/">
+<link rel="alternate" hreflang="en" href="https://mostraapp.com/en/guide/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mostra">
+<meta property="og:title" content="Mostra kullanım kılavuzu">
+<meta property="og:description" content="Nokta, çizgi, alan, doğrultu/eğim, rota, çevrimdışı harita, KMZ/QGIS/DXF aktarma: adım adım, ekran görüntüleriyle.">
+<meta property="og:url" content="https://mostraapp.com/kilavuz/">
+<meta property="og:image" content="https://mostraapp.com/img/og-tr.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<a class="skip" href="#toc">İçeriğe geç</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo-192.png" alt="" width="32" height="32">Mostra</a>
+    <nav aria-label="Bölümler">
+      <a class="opt" href="/#ozellikler">Özellikler</a>
+      <a class="guide-link" href="/kilavuz/" aria-current="page">Kullanım kılavuzu</a>
+      <a class="opt" href="/#istek">İstek ve şikâyet</a>
+      <a class="lang" href="/en/guide/" hreflang="en" lang="en" title="English">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="guide-hero">
+  <div class="wrap">
+    <h1>Mostra kullanım kılavuzu</h1>
+    <p class="guide-lead">Bu kılavuz, Mostra'yı sahada adım adım nasıl kullanacağınızı anlatır: haritada nokta, çizgi ve alan çizmek, telefonla doğrultu/eğim ölçmek, rota kaydetmek, internetsiz çalışmak ve verilerinizi ofise aktarmak. Teknik bilgi gerekmez; sırayla okuyabilir ya da aşağıdaki içindekilerden doğrudan ihtiyacınız olan bölüme gidebilirsiniz.</p>
+    <p class="guide-lead">Düğme adları <strong>kalın</strong> yazılır ve uygulamadaki adlarıyla aynıdır. Uygulamadaki “Ayrıntılı kullanım kılavuzu” düğmeleri sizi doğrudan ilgili bölüme getirir.</p>
+      </div>
+</div>
+
+<div class="wrap guide-body">
+<nav class="guide-toc" id="toc" aria-labelledby="toc-title">
+<h2 id="toc-title">İçindekiler</h2>
+<ol>
+<li><a href="#baslarken">Başlarken</a></li>
+<li><a href="#projeler">Projeler</a></li>
+<li><a href="#klasorler">Klasörler</a></li>
+<li><a href="#cizim">Nokta, çizgi ve alan çizmek</a></li>
+<li><a href="#gorunum">Görünüm: renk, desen, simge, etiket</a></li>
+<li><a href="#ogeler">Öğeler: seçmek, düzenlemek, silmek</a></li>
+<li><a href="#dogrultu-egim">Doğrultu ve eğim ölçmek</a></li>
+<li><a href="#stereonet">Stereonet</a></li>
+<li><a href="#fotograflar">Fotoğraflar</a></li>
+<li><a href="#rota">Rota kaydı</a></li>
+<li><a href="#olcum">Mesafe ve alan ölçmek</a></li>
+<li><a href="#koordinatlar">Koordinatlar</a></li>
+<li><a href="#altliklar">Harita türleri ve altlık kaynakları</a></li>
+<li><a href="#esri-anahtari">Kendi Esri anahtarınız</a></li>
+<li><a href="#cevrimdisi">İnternetsiz harita</a></li>
+<li><a href="#ice-aktarma">İçe aktarma</a></li>
+<li><a href="#disa-aktarma">Dışa aktarma</a></li>
+<li><a href="#yedekleme">Yedekleme</a></li>
+<li><a href="#ayarlar">Ayarlar</a></li>
+<li><a href="#istek">İstek, şikâyet ve yardım</a></li>
+<li><a href="#gorseller">Görseller hakkında</a></li>
+</ol>
+</nav>
+
+<section id="baslarken" class="guide-sec">
+<h2>Başlarken</h2>
+<h3>İlk açılış</h3>
+<p>Mostra'yı ilk açtığınızda kısa bir uygulama içi rehber başlar ve temel düğmeleri tek tek gösterir. İsterseniz geçebilirsiniz. Rehbere sonradan dönmek için yan menüden <strong>Nasıl kullanılır?</strong> ekranını açın ve <strong>Rehberi baştan başlat</strong> düğmesine dokunun.</p>
+<p>Uygulama konum izni ister: konumunuzu haritada göstermek, GPS ile nokta koymak ve rota kaydetmek için gerekir. Konum yalnızca telefonunuzda kalır. Hesap açmanız gerekmez.</p>
+
+<h3>Ana ekranın parçaları</h3>
+<ul>
+<li><strong>Üstte:</strong> solda menü düğmesi; yanında açık projenin adı (dokununca projeler listesi açılır); sağda <strong>katman</strong> düğmesi (harita türü). İnternet yoksa ya da <strong>Yalnız çevrimdışı</strong> açıksa yanda bir çevrimdışı etiketi görünür.</li>
+<li><strong>Sağda:</strong> cetvel düğmesi (<strong>Ölç</strong>) ve <strong>Konumum</strong> düğmesi. Haritayı döndürürseniz bir kuzey oku da çıkar; dokununca harita yeniden kuzey yukarı olur.</li>
+<li><strong>Ortada:</strong> artı imleç.</li>
+<li><strong>Altta:</strong> koordinat çubuğu ve onun altında araç çubuğu: <strong>Nokta</strong>, <strong>Çizgi</strong>, <strong>Alan</strong>, <strong>Doğrultu</strong>, <strong>Rota</strong>, <strong>Klasörler</strong>.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/harita.webp" alt="Mostra ana ekranı: uydu görüntüsü üstünde traverten, neojen ve alüvyon alanları, faylar, doğrultu/eğim sembolleri, numuneler, mostra noktaları ve rota; altta koordinat çubuğu ve araç çubuğu" width="432" height="960" loading="lazy"><figcaption>Ana ekran: üstte menü, proje adı ve katman düğmesi; altta koordinat çubuğu ve araçlar</figcaption></figure><figure><img src="/img/kilavuz/menu.webp" alt="Yan menü: Projeler, Klasörler, Etiketler, Stereonet; Veri bölümünde İçe aktar ve Dışa aktar; Harita bölümünde Koordinata git, Çevrimdışı haritalar, Altlık kaynakları ve Yalnız çevrimdışı" width="432" height="960" loading="lazy"><figcaption>Yan menü</figcaption></figure></div>
+<aside class="guide-tip"><strong>İpucu:</strong> Bir düğmenin ne yaptığını unuttuysanız üstüne basılı tutun; kısa bir açıklama çıkar.</aside>
+
+<h3>Artı imleç mantığı</h3>
+<p>Ekranın ortasındaki artı imleç, ekleme yapılacak yeri gösterir. Haritayı parmağınızla kaydırarak artıyı istediğiniz yere getirin, sonra ekleme düğmesine (<strong>+</strong>) basın. Doğrudan haritaya dokunmak da aynı işi görür. Artının altındaki noktanın koordinatı, ekranın altındaki koordinat çubuğunda yazar.</p>
+<p>Çizim açık değilken haritada bir yere basılı tutarsanız oraya hemen bir nokta konur.</p>
+
+<h3>Konumum düğmesi</h3>
+<ol class="guide-steps">
+<li>Dokunun: harita konumunuza gider ve sizi izler.</li>
+<li>Bir kez daha dokunun: harita, telefonun baktığı yöne göre döner.</li>
+<li>Üçüncü dokunuşta harita yine kuzey yukarı olur.</li>
+</ol>
+
+<h3>Yan menü</h3>
+<p>Sol üstteki menü düğmesine dokunun.</p>
+<ul>
+<li><strong>Proje:</strong> <strong>Projeler</strong>, <strong>Klasörler</strong>, <strong>Etiketler</strong> (haritadaki adları topluca açıp kapatan anahtar), <strong>Stereonet</strong>.</li>
+<li><strong>Veri:</strong> <strong>İçe aktar</strong>, <strong>Dışa aktar</strong>.</li>
+<li><strong>Harita:</strong> <strong>Koordinata git</strong>, <strong>Çevrimdışı haritalar</strong>, <strong>Altlık kaynakları</strong>, <strong>Yalnız çevrimdışı</strong> ve <strong>Ekranı açık tut</strong> anahtarları.</li>
+<li>Altta: <strong>Nasıl kullanılır?</strong>, <strong>İstek ve şikâyet</strong>, <strong>Ayarlar</strong>, <strong>Hakkında</strong>.</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="projeler" class="guide-sec">
+<h2>Projeler</h2>
+<p>Her saha çalışması için ayrı bir proje açabilirsiniz. Projeler yalnızca telefonunuzda saklanır. Bir projenin içinde klasörler, öğeler, ölçümler ve fotoğraflar bulunur.</p>
+<h3>Yeni proje oluşturmak</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>Projeler</strong>'e dokunun (ya da üstteki proje adına dokunun).</li>
+<li>Sağ alttaki <strong>Yeni proje</strong> düğmesine dokunun.</li>
+<li>Bir ad yazın ve onaylayın. Yeni proje açılır.</li>
+</ol>
+<h3>Proje açmak, adını değiştirmek, silmek</h3>
+<ul>
+<li><strong>Açmak:</strong> listede projeye dokunun. Her satırda öğe sayısı ve son değişiklik tarihi yazar.</li>
+<li><strong>Yeniden adlandırmak ya da silmek:</strong> satırın sağındaki üç nokta menüsünü kullanın (<strong>Yeniden adlandır</strong>, <strong>Sil</strong>). Açık olan proje silinemez; önce başka bir projeye geçin.</li>
+</ul>
+<aside class="guide-tip"><strong>Dikkat:</strong> Bir projeyi silmek, içindeki her şeyi (klasörler, öğeler, ölçümler, fotoğraflar) siler ve geri alınamaz. Silmeden önce <a href="#yedekleme">yedek alın</a>.</aside>
+<h3>Klasörü başka projeye kopyalamak ya da taşımak</h3>
+<ol class="guide-steps">
+<li><strong>Klasörler</strong> ekranını açın.</li>
+<li>Klasörün üç nokta menüsünden <strong>Başka projeye kopyala</strong> ya da <strong>Başka projeye taşı</strong>'yı seçin.</li>
+<li>Listeden hedef projeyi seçin. Taşıma için onay istenir. Klasör, içindeki öğelerle birlikte hedef projenin en üst düzeyine gelir.</li>
+</ol>
+<p>Başka proje yoksa uygulama bunu söyler; önce <strong>Projeler</strong> ekranından yeni bir proje oluşturun.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/projeler.webp" alt="Projeler listesi: Kocabaş traverten sahası ve öğe sayıları" width="432" height="960" loading="lazy"><figcaption>Projeler listesi</figcaption></figure></div>
+<p><a href="#klasorler">Klasörler</a> bölümünde klasör menüsünü ayrıntılı görebilirsiniz.</p>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="klasorler" class="guide-sec">
+<h2>Klasörler</h2>
+<p>Eklediğiniz her şey (nokta, çizgi, alan, iz, ölçüm) klasörlerde durur. Klasörler iç içe olabilir: örneğin <em>Litoloji</em>, <em>Faylar</em>, <em>Numuneler</em>. Hiçbir klasöre konmamış öğeler <strong>Klasörsüz öğeler</strong> satırında görünür.</p>
+<h3>Klasörler ekranını açmak</h3>
+<p>Alttaki araç çubuğunda <strong>Klasörler</strong>'e ya da menüden <strong>Klasörler</strong>'e dokunun. Listede bir öğeye dokunursanız ekran kapanır ve harita o öğeye gider.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/klasorler.webp" alt="Klasörler ekranı: Litoloji, Dokanaklar, Faylar, Ölçümler, Numuneler, Mostralar ve ocak aynaları, Rotalar" width="432" height="960" loading="lazy"><figcaption>Klasörler ekranı</figcaption></figure><figure><img src="/img/kilavuz/klasorler2.webp" alt="Klasörler ekranında Numuneler klasörü açık; içindeki numuneler listelenmiş" width="432" height="960" loading="lazy"><figcaption>Bir klasörü açınca öğeleri görünür</figcaption></figure></div>
+<h3>Klasör ve alt klasör oluşturmak</h3>
+<ol class="guide-steps">
+<li>Klasörler ekranında üstteki <strong>Yeni klasör</strong> simgesine dokunun.</li>
+<li>Klasörün adını yazın.</li>
+<li>Alt klasör için klasörün üç nokta menüsünden <strong>Alt klasör</strong>'ü seçin.</li>
+</ol>
+<h3>Yeni öğeler hangi klasöre gider?</h3>
+<p>Yeni bir öğe, en son kaydettiğiniz öğenin klasörüne konur. Başta klasörsüzdür. Öğenin düzenleme ekranında <strong>Klasör</strong> satırından klasör seçin; ondan sonra eklediğiniz öğeler de o klasöre gider.</p>
+<h3>Klasörün üç nokta menüsü</h3>
+<p>Her klasör satırında bir <strong>göz</strong> simgesi (klasörü haritada gizler ya da gösterir; gizli klasör listede soluk görünür) ve bir üç nokta menüsü bulunur. Menüde şunlar var:</p>
+<ul>
+<li><strong>Alt klasör</strong>: içine yeni klasör ekler.</li>
+<li><strong>Klasör ayarları</strong>: aşağıda anlatılıyor.</li>
+<li><strong>Klasöre taşı</strong>: klasörü başka bir klasörün içine alır.</li>
+<li><strong>Başka projeye kopyala</strong> / <strong>Başka projeye taşı</strong>.</li>
+<li><strong>Dışa aktar</strong>: yalnız bu klasörü aktarır (<a href="#disa-aktarma">Dışa aktarma</a>).</li>
+<li><strong>İçindekileri seç</strong>: klasördeki bütün öğeleri seçer.</li>
+<li><strong>Sil</strong>: klasörü, alt klasörlerini ve içindeki öğeleri siler; önce sorar.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/klasor-menu.webp" alt="Bir klasörün üç nokta menüsü: Alt klasör, Klasör ayarları, Klasöre taşı, Başka projeye kopyala, Başka projeye taşı, Dışa aktar, İçindekileri seç, Sil" width="432" height="960" loading="lazy"><figcaption>Klasörün üç nokta menüsü</figcaption></figure></div>
+<h3>Klasör ayarları</h3>
+<p>Üç nokta menüsünden <strong>Klasör ayarları</strong>'nı açın. Burada şunları ayarlarsınız:</p>
+<ul>
+<li><strong>Klasör adı</strong> ve <strong>Renk</strong>.</li>
+<li><strong>Varsayılan görünüm</strong>: önce tür sorulur (Nokta, Çizgi ya da Alan), sonra <a href="#gorunum">görünüm ekranı</a> açılır. Klasördeki öğeler bu görünümü alır. Görünümü ayrıca düzenlenmiş öğeler varsa uygulama sorar: <strong>Hepsine uygula</strong> ya da <strong>Kendi görünümleri kalsın</strong>.</li>
+<li><strong>Etiketleri göster</strong>: bu klasördeki adların haritada yazılıp yazılmayacağı.</li>
+<li><strong>Otomatik ad</strong>: yeni öğelere sırayla ad verir.</li>
+<li><strong>Öznitelik alanları</strong>: klasördeki her öğe için doldurulacak ek bilgiler.</li>
+</ul>
+<h3>Otomatik ad kalıbı</h3>
+<p>Kalıba bir sayaç yer tutucusu yazın:</p>
+<ul>
+<li><code>{000}</code>: sıfır dolgulu sayı (üç hane). <code>KCB-{000}</code> yazarsanız adlar KCB-001, KCB-002, KCB-003… diye gider. <code>{00}</code> iki hane, <code>{0000}</code> dört hane verir.</li>
+<li><code>{n}</code>: düz sayı (1, 2, 3…).</li>
+<li>Kalıpta yer tutucu yoksa sayı adın sonuna eklenir.</li>
+</ul>
+<p>Ayar ekranında kalıbın yanında sıradaki ad görünür (örneğin <em>KCB-{000} → KCB-007</em>). Kalıp alt klasörlere de geçer.</p>
+<h3>Öznitelik alanları</h3>
+<ol class="guide-steps">
+<li>Klasör ayarlarında <strong>Alan ekle</strong>'ye dokunun.</li>
+<li><strong>Alan adı</strong> yazın (örneğin <em>Litoloji</em>).</li>
+<li><strong>Tür</strong> seçin: <strong>Metin</strong>, <strong>Sayı</strong>, <strong>Seçim listesi</strong>, <strong>Tarih</strong> ya da <strong>Evet / hayır</strong> (onay kutusu). Seçim listesinde seçenekleri virgülle ayırarak yazın.</li>
+<li>Doldurulması şart olsun istiyorsanız <strong>Zorunlu</strong>'yu açın.</li>
+</ol>
+<p>Alanlar alt klasörlere de geçer. Öğeyi düzenlerken <strong>Öznitelikler</strong> başlığı altında doldurulur; dışa aktarmada tabloda sütun olurlar.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/klasor-ayar.webp" alt="Numuneler klasörünün ayarları: otomatik ad KCB-{000} ve sıradaki ad KCB-007; Litoloji (metin), Amaç (seçim) ve Ağırlık (kg) (sayı) öznitelik alanları" width="432" height="960" loading="lazy"><figcaption>Klasör ayarları: otomatik ad ve öznitelik alanları</figcaption></figure></div>
+<h3>Arama, süzme ve sıralama</h3>
+<ul>
+<li>Üstteki arama kutusu adda, notta ve özniteliklerde arar.</li>
+<li>Arama kutusunun altındaki çipler türe göre süzer: <strong>Nokta</strong>, <strong>Çizgi</strong>, <strong>Alan</strong>, <strong>İz</strong>, <strong>Yapısal ölçüm</strong>. Birden fazlasını seçebilirsiniz.</li>
+<li>Sıralama simgesi: <strong>Ada göre</strong>, <strong>Tarihe göre</strong>, <strong>Bana uzaklığa göre</strong> (konum açıksa).</li>
+</ul>
+<h3>Taşımak ve toplu işlem</h3>
+<ul>
+<li><strong>Sürükle-bırak:</strong> bir öğeyi ya da klasörü basılı tutup başka bir klasörün üstüne sürükleyin. Klasörden çıkarmak için ekranda beliren <strong>Klasörden çıkarmak için buraya bırak</strong> alanına bırakın. Taşıyınca alttan <strong>Geri al</strong> çıkar.</li>
+<li><strong>Seçmek:</strong> bir öğeyi basılı tutup kıpırdatmadan bırakırsanız seçilir; klasör için <strong>İçindekileri seç</strong>'i kullanın. Seçince üstte şu düğmeler çıkar: <strong>Klasöre taşı</strong>, <strong>Görünüm</strong> (hepsine aynı görünüm), <strong>Dışa aktar</strong>, <strong>Sil</strong>.</li>
+<li><strong>Haritada gizlemek:</strong> her öğenin ve klasörün satırındaki göz simgesi, onu haritadan kaldırır (silmez).</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="cizim" class="guide-sec">
+<h2>Nokta, çizgi ve alan çizmek</h2>
+<p>Alttaki araç çubuğundan <strong>Nokta</strong>, <strong>Çizgi</strong> ya da <strong>Alan</strong>'ı seçin. Üstte seçtiğiniz aracın adı ve ne yapacağınız yazan bir kart çıkar. Çizim sırasında haritayı iki parmakla kaydırıp yakınlaştırabilirsiniz.</p>
+<h3>Nokta koymak</h3>
+<ol class="guide-steps">
+<li>Alttaki <strong>Nokta</strong> düğmesine dokunun.</li>
+<li>Haritada noktanın yerine dokunun. Ya da haritayı kaydırıp artı imleci yere getirin ve <strong>+</strong> (<strong>İmleçten ekle</strong>) düğmesine basın.</li>
+<li>Nokta hemen kaydedilir ve <strong>Yeni öğe</strong> ekranı açılır: ad, açıklama, fotoğraf, öznitelikleri girip <strong>Kaydet</strong>'e dokunun. Bu ekranı kapatsanız da nokta yerinde kalır.</li>
+</ol>
+<p>Bulunduğunuz yere nokta koymak için <strong>GPS'ten ekle</strong> (hedef simgeli düğme) kullanın. <strong>GPS ortalaması</strong> penceresi açılır: GPS okumalarını doğruluklarına göre ortalar ve “kaç okuma, ortalama doğruluk” yazar. Birkaç saniye bekleyin, sonra <strong>Bu konumu kullan</strong>'a dokunun. Tek okumaya göre sahada birkaç metre daha doğru sonuç verir.</p>
+<aside class="guide-tip"><strong>İpucu:</strong> Çizim kapalıyken haritada bir yere basılı tutmak da oraya hemen nokta koyar.</aside>
+<h3>Çizgi ya da alan çizmek</h3>
+<ol class="guide-steps">
+<li><strong>Çizgi</strong> ya da <strong>Alan</strong> düğmesine dokunun.</li>
+<li>Köşeleri sırayla ekleyin: haritaya dokunarak, artı imleçle (<strong>+</strong>) ya da <strong>GPS'ten ekle</strong> ile. GPS ile her dokunuşta bulunduğunuz konum bir köşe olur; yürüyerek köşe köşe çizebilirsiniz.</li>
+<li>Üstteki kartta canlı bilgi görürsünüz: <em>İmlece 517 m · toplam 2,05 km · 4 köşe</em>. Alanda çevre ve alan da yazar.</li>
+<li>Çizgide en az 2, alanda en az 3 köşe olunca <strong>Bitir</strong>'e dokunun.</li>
+<li><strong>Yeni öğe</strong> ekranı açılır; adı ve notu girip <strong>Kaydet</strong>'e dokunun.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/cizim.webp" alt="Çizgi çizme modu: üstte “Çizgi çiz”, imlece uzaklık, toplam uzunluk, köşe sayısı ve Bitir düğmesi; altta geri al, ileri al, serbest el, köşeye yapış, GPS'ten ekle ve + düğmeleri" width="432" height="960" loading="lazy"><figcaption>Çizgi çizerken: canlı mesafe üstte, çizim araçları altta</figcaption></figure></div>
+<h3>Alt çubuktaki çizim araçları</h3>
+<ul>
+<li><strong>Geri al</strong> ve <strong>İleri al</strong>: son köşeyi geri alır ya da yeniden getirir.</li>
+<li><strong>Serbest el</strong>: açıkken parmağınızı haritada sürükleyerek çizersiniz; haritayı kaydırmak için iki parmak kullanın.</li>
+<li><strong>Köşeye yapış</strong> (açık gelir): başka öğelerin köşesine yakın dokunursanız köşe tam o noktaya yapışır; komşu çizgiler ve alanlar boşluksuz birleşir. İstemezseniz kapatın.</li>
+<li><strong>GPS'ten ekle</strong> ve <strong>+</strong> (<strong>İmleçten ekle</strong>): sağda.</li>
+<li>Üst karttaki <strong>×</strong> çizimden vazgeçirir; birkaç köşe çizdiyseniz önce sorar.</li>
+</ul>
+<h3>Çizimi sonradan düzenlemek (Geometri)</h3>
+<ol class="guide-steps">
+<li>Haritada öğeye dokunup seçin.</li>
+<li>Kartta <strong>Geometri</strong>'ye dokunun.</li>
+<li>Köşe tutamaklarını sürükleyerek köşeleri taşıyın. Bir köşeyi silmek için üstüne basılı tutun. İki köşe arasındaki küçük tutamağa dokunursanız araya yeni bir köşe eklenir.</li>
+<li>Çizgide yön yanlışsa <strong>Yönü çevir</strong>'e dokunun (jeolojik süsün tarafı çizgi yönüne göre belirlenir).</li>
+<li><strong>Bitir</strong>'e (noktada <strong>Kaydet</strong>'e) dokunun. Noktayı taşımak için yeni yere dokunun ya da artıyı getirip <strong>+</strong>'ya basın.</li>
+</ol>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="gorunum" class="guide-sec">
+<h2>Görünüm: renk, desen, simge, etiket</h2>
+<p>Her öğenin haritadaki görünümünü değiştirebilirsiniz. Ayrıca bir klasöre <a href="#klasorler">varsayılan görünüm</a> verirseniz içindeki öğeler onu alır.</p>
+<h3>Görünüm ekranını açmak</h3>
+<ol class="guide-steps">
+<li>Öğeyi seçin ve kartta <strong>Düzenle</strong>'ye dokunun.</li>
+<li><strong>Görünüm</strong> bölümünde <strong>Desen, kalınlık, şekil, etiket…</strong> (nokta için <strong>Şekil, boyut, etiket…</strong>) satırına dokunun.</li>
+<li>İstediğiniz ayarları yapıp sağ üstte <strong>Kaydet</strong>'e dokunun.</li>
+</ol>
+<p>Görünüm klasörden geliyorsa ekran bunu söyler; burada değiştirirseniz yalnız bu öğe değişir. Geri dönmek için <strong>Klasörün görünümüne dön</strong>'e dokunun. Birçok öğeyi birden değiştirmek için <a href="#klasorler">Klasörler</a> ekranında seçip <strong>Görünüm</strong>'ü kullanın.</p>
+<h3>Nokta görünümü</h3>
+<ul>
+<li><strong>Renk</strong>: hazır renkler ve <strong>Özel renk</strong> (HEX kodu).</li>
+<li><strong>Şekil</strong>: şekiller ve simgeler tek listede. Kendi resminizden simge yapabilirsiniz: listenin sonundaki galeri ya da kamera düğmesine dokunun, resmi seçin ve simgeye bir ad verin (<strong>Resimden ikon</strong>). Eklediğiniz simgeyi silmek için üzerine basılı tutun.</li>
+<li><strong>Boyut</strong>: kaydırıcıyla.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/stil-nokta.webp" alt="Nokta görünümü ekranı: renk, şekil ya da simge, boyut ve etiket ayarları" width="432" height="960" loading="lazy"><figcaption>Nokta görünümü: şekil, simge, boyut</figcaption></figure></div>
+<h3>Çizgi ve alan görünümü</h3>
+<ul>
+<li><strong>Renk</strong> ve <strong>Kalınlık</strong>.</li>
+<li><strong>Çizgi deseni</strong>: <strong>Düz</strong>, <strong>Kesikli</strong>, <strong>Uzun kesikli</strong>, <strong>Noktalı</strong>, <strong>Kesik-nokta</strong>, <strong>Özel</strong>. Özel desende çizgi ve boşluk uzunluklarını piksel olarak sırayla yazarsınız (çizgi, boşluk, çizgi, boşluk…; örneğin <code>12, 6</code>).</li>
+<li><strong>Jeolojik süs</strong> (çizgide): <strong>Yok</strong>, <strong>Bindirme fayı</strong>, <strong>Normal fay</strong>, <strong>Sağ yanal fay</strong>, <strong>Sol yanal fay</strong>, <strong>Antiklinal</strong>, <strong>Senklinal</strong>, <strong>Devrik antiklinal</strong>, <strong>Devrik senklinal</strong>, <strong>Monoklinal</strong>. Süs seçince <strong>Süs tarafı</strong> (<strong>Sol</strong> ya da <strong>Sağ</strong>) çıkar. Taraf, çizgiyi çizdiğiniz yöne göredir; ters çıkarsa tarafı değiştirin ya da geometride <strong>Yönü çevir</strong>'i kullanın.</li>
+<li><strong>Beyaz kenar</strong> (çizgide): uydu görüntüsü üstünde çizgiyi belirginleştirir.</li>
+<li><strong>Uç oku</strong> (çizgide): <strong>Yok</strong>, <strong>Sonda</strong>, <strong>İki uçta</strong>.</li>
+<li><strong>Alanda:</strong> <strong>Dolgu rengi</strong>, <strong>Dolgu opaklığı</strong> (saydamlık) ve <strong>Tarama</strong>: <strong>Yok</strong>, <strong>Çapraz</strong>, <strong>Ters çapraz</strong>, <strong>Kafes</strong>, <strong>Yatay</strong>, <strong>Dikey</strong>, <strong>Nokta</strong>.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/stil-cizgi.webp" alt="Çizgi görünümü ekranı: renk, kalınlık, çizgi deseni ve jeolojik süs seçenekleri" width="432" height="960" loading="lazy"><figcaption>Çizgi görünümü: kalınlık ve desen</figcaption></figure><figure><img src="/img/kilavuz/stil-cizgi2.webp" alt="Çizgi görünümü ekranının devamı: süs tarafı, beyaz kenar, uç okları ve etiket ayarları" width="432" height="960" loading="lazy"><figcaption>Devamı: süs tarafı, beyaz kenar, uç okları, etiket</figcaption></figure></div>
+<h3>Etiket</h3>
+<p>Görünüm ekranının altındaki <strong>Etiket</strong> bölümünde:</p>
+<ul>
+<li><strong>Klasöre göre</strong> / <strong>Açık</strong> / <strong>Kapalı</strong>: bu öğenin adı haritada yazılsın mı? “Klasöre göre” klasörün ayarını izler; o da ayarlanmadıysa menüdeki genel <strong>Etiketler</strong> anahtarı geçerlidir.</li>
+<li><strong>Etikette yazan</strong>: <strong>Ad</strong> ya da <strong>Ölçü (uzunluk / alan)</strong> (nokta için yalnız ad).</li>
+<li><strong>Etiket boyutu</strong> ve <strong>Etiket rengi</strong>.</li>
+</ul>
+<aside class="guide-tip"><strong>İpucu:</strong> Faylar için önce bir <em>Faylar</em> klasörü açın, varsayılan görünümüne kırmızı renk ve uygun jeolojik süsü verin; sonra bu klasöre çizdiğiniz bütün çizgiler aynı biçimde görünür. Haritadan uzaklaşınca işaretler küçülür ve adlar gizlenir; eğim sayıları görünür kalır.</aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="ogeler" class="guide-sec">
+<h2>Öğeler: seçmek, düzenlemek, silmek</h2>
+<p>Haritadaki her nokta, çizgi, alan, iz ve ölçüm noktası bir <strong>öğe</strong>dir.</p>
+<h3>Seçim kartı</h3>
+<p>Haritada bir öğeye dokunun; altta <strong>seçim kartı</strong> açılır. Kartta öğenin adı, türü, çizgi uzunluğu ya da alan ve çevre, varsa ölçümler (örneğin <em>Tabaka 112/12</em>), klasörü ve açıklaması yazar. Noktanın koordinatına dokunursanız kopyalanır. Boş bir yere dokunarak ya da kartın sağ üstündeki <strong>×</strong> ile seçimi kapatırsınız.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/secim.webp" alt="KCB-002 numunesine dokununca altta açılan seçim kartı: Düzenle, Geometri ve simge düğmeleri" width="432" height="960" loading="lazy"><figcaption>Nokta seçilince açılan kart</figcaption></figure><figure><img src="/img/kilavuz/secim-cizgi.webp" alt="Kocabaş fayı çizgisinin seçim kartı; uzunluğu ve açıklaması görünüyor" width="432" height="960" loading="lazy"><figcaption>Çizgi seçilince: uzunluk ve açıklama</figcaption></figure><figure><img src="/img/kilavuz/secim-olcum.webp" alt="Ö-02 ölçüm noktasının seçim kartı: Tabaka 112/12" width="432" height="960" loading="lazy"><figcaption>Ölçüm noktası seçilince: ölçüm kartta yazar</figcaption></figure></div>
+<h3>Kartın düğmeleri</h3>
+<ul>
+<li><strong>Düzenle</strong>: düzenleme ekranını açar.</li>
+<li><strong>Geometri</strong>: şeklini ve yerini düzenler (<a href="#cizim">Çizim</a>).</li>
+<li>Simge düğmeleri (üzerine basılı tutunca adı görünür):
+  <ul>
+  <li><strong>Ölçüm ekle</strong>: yalnız ölçüm noktalarında; aynı noktaya yeni doğrultu/eğim ölçümü ekler.</li>
+  <li><strong>Hedefe git</strong>: üstte bir <strong>Hedef</strong> kartı açar; öğeye kalan mesafeyi, yönü ve telefonun yönüne göre dönen bir oku gösterir (GPS gerekir). Kapatmak için kartın <strong>×</strong>'ine (<strong>Hedefi kapat</strong>) dokunun.</li>
+  <li><strong>Haritada göster</strong>: haritayı öğeye yaklaştırır.</li>
+  <li><strong>Sil</strong>: öğeyi siler. Altta kısa süre <strong>Geri al</strong> çıkar; yanlışlıkla sildiyseniz hemen ona dokunun.</li>
+  </ul>
+</li>
+</ul>
+<h3>Düzenleme ekranı</h3>
+<ol class="guide-steps">
+<li>Kartta <strong>Düzenle</strong>'ye dokunun.</li>
+<li><strong>Ad</strong> yazın, <strong>Klasör</strong> satırından klasörünü seçin.</li>
+<li><strong>Görünüm</strong> bölümünden renk, şekil ve etiketi değiştirin (<a href="#gorunum">Görünüm</a>).</li>
+<li><strong>Açıklama / not</strong> alanına notunuzu yazın.</li>
+<li><strong>Fotoğraflar</strong> bölümünden fotoğraf ekleyin (<a href="#fotograflar">Fotoğraflar</a>).</li>
+<li>Öğenin ölçümleri varsa <strong>Yapısal ölçümler</strong> bölümünde listelenir.</li>
+<li>Klasörün <strong>Öznitelikler</strong> alanlarını doldurun; <strong>Zorunlu</strong> işaretli alanlar boş bırakılamaz.</li>
+<li>Sağ üstte <strong>Kaydet</strong>'e dokunun.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/oge.webp" alt="KCB-002 numunesinin düzenleme ekranı: ad, klasör, görünüm, açıklama, fotoğraflar ve öznitelik alanları" width="432" height="960" loading="lazy"><figcaption>Öğe düzenleme ekranı</figcaption></figure></div>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="dogrultu-egim" class="guide-sec">
+<h2>Doğrultu ve eğim ölçmek</h2>
+<p>Mostra, telefonun pusula ve eğim sensörleriyle tabaka, eklem, fay gibi yüzeylerin doğrultu ve eğimini; çizgisel yapıların da dalım yönü ve dalımını ölçer. İsterseniz değerleri elle de girebilirsiniz.</p>
+<h3>Ölçüm nereye kaydedilir?</h3>
+<ul>
+<li>Haritada bir <strong>ölçüm noktası</strong> seçiliyse yeni ölçüm o noktaya eklenir.</li>
+<li>Seçili ölçüm noktası yoksa yeni bir ölçüm noktası oluşur: GPS doğruluğu 30 m'den iyiyse bulunduğunuz yerde, değilse artı imlecin olduğu yerde. Adı klasörün otomatik ad kalıbından gelir; kalıp yoksa <em>ST-001</em>, <em>ST-002</em>… diye gider.</li>
+</ul>
+<h3>Ölçüm türleri (modlar)</h3>
+<p>Ekranda <strong>Ölçüm türü</strong> altında üç seçenek vardır:</p>
+<ul>
+<li><strong>Doğrultu</strong>: yalnız doğrultu çizgisinin yönünü ölçer (pusula).</li>
+<li><strong>Eğim yönü / eğim</strong>: bir düzlemin eğim yönünü ve eğimini ölçer.</li>
+<li><strong>Lineasyon</strong>: çizgisel yapının dalım yönünü ve dalımını ölçer.</li>
+</ul>
+<h3>Düzlemi (tabakayı) ölçmek</h3>
+<ol class="guide-steps">
+<li>Alttaki araç çubuğunda <strong>Doğrultu</strong>'ya dokunun.</li>
+<li><strong>Ölçüm türü</strong>'nden <strong>Eğim yönü / eğim</strong>'i seçin.</li>
+<li>Telefonun <strong>sırtını</strong> ölçeceğiniz yüzeye yaslayın, ekran yukarı baksın.</li>
+<li>Ekrandaki <strong>daireye dokunun</strong> (<em>Ölçmek için daireye dokunun</em>). Canlı okuma başlar.</li>
+<li>Telefonu <strong>2 saniye kıpırdatmayın</strong>. Değer kendiliğinden yakalanır; ekranda <em>Sabit tutun (±…°)</em> yazısı ve bir ilerleme göstergesi görürsünüz. İsterseniz daireye bir kez daha dokunarak değeri kendiniz dondurabilirsiniz.</li>
+<li>Yakalanan değer ekranda görünür (örneğin <em>304/15</em>). Beğenmediyseniz <strong>Yeniden ölç</strong>'e dokunun.</li>
+<li>İsterseniz <strong>Güven</strong> için 1–3 yıldız verin, <strong>Açıklama / not</strong> yazın, <strong>Fotoğraflar</strong> ekleyin.</li>
+<li><strong>Kaydet</strong>'e dokunun.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-yakala.webp" alt="Doğrultu/eğim ölçer: yakalanmış ölçüm 304/15, ölçüm türü seçimi ve Yeniden ölç düğmesi" width="432" height="960" loading="lazy"><figcaption>Yakalanmış bir ölçüm: 304/15</figcaption></figure></div>
+<h3>Doğrultuyu ve lineasyonu ölçmek</h3>
+<ul>
+<li><strong>Doğrultu:</strong> telefonun uzun kenarını doğrultu çizgisi boyunca tutun, telefon yatay olsun. Bu türde pusula ekran açılır açılmaz çalışır; değeri almak için daireye dokunun. Telefon dik tutulursa yön okunamaz; yatay tutun.</li>
+<li><strong>Lineasyon:</strong> telefonun uzun kenarını çizgisel yapı boyunca tutun; üst kenar dalım yönüne baksın. Daireye dokunarak başlatın, aynı şekilde yakalayın. Sonuç <strong>Dalım yönü</strong> ve <strong>Dalım</strong> olarak yazılır.</li>
+</ul>
+<h3>Ölçüm ayarları</h3>
+<p>Ekranın altındaki <strong>Ölçüm ayarları</strong> satırını açın:</p>
+<ul>
+<li><strong>Otomatik yakala</strong>: telefon 2 saniye sabit kalınca değeri kendiliğinden alır. Kapatırsanız değeri daireye dokunarak siz dondurursunuz.</li>
+<li><strong>Manyetik sapma</strong>: pusula manyetik kuzeyi gösterir; harita ise gerçek kuzeyi kullanır. Mostra aradaki farkı (sapmayı) bulunduğunuz yere göre <strong>WMM2025</strong> modelinden kendisi hesaplar ve değerleri gerçek kuzeye çevirir. Satıra dokunup kendi değerinizi de yazabilirsiniz (<em>Elle sapma, doğu +</em>); <strong>Otomatik</strong> düğmesi WMM2025'e döner. Sapmayı değiştirirseniz ölçümü yeniden yapmanız gerekir.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-ayar.webp" alt="Ölçüm ayarları açık: Otomatik yakala, Manyetik sapma (WMM2025, otomatik 5,6°) ve Elle gir" width="432" height="960" loading="lazy"><figcaption>Ölçüm ayarları: otomatik yakalama ve manyetik sapma</figcaption></figure></div>
+<p>Pusula kalibrasyonu zayıfsa ekran uyarır: telefonu havada birkaç kez 8 çizer gibi döndürün.</p>
+<h3>Elle girmek</h3>
+<ol class="guide-steps">
+<li>Ölçüm ekranında <strong>Elle gir</strong>'e (ya da üstteki klavye simgesine) dokunun.</li>
+<li>Düzlemde <strong>Doğrultu (sağ el kuralı)</strong>, <strong>Eğim</strong> ve <strong>Eğim yönü</strong> alanlarından uygun olanları doldurun. Doğrultu ya da eğim yönünden birini yazmanız yeter. Eğim yazdıysanız eğim yönünü de belirtin; <strong>Eğim yönü için hızlı seçim</strong> düğmeleri (K, KD, D, GD…) işinizi kolaylaştırır.</li>
+<li>Lineasyonda <strong>Dalım yönü</strong> ve <strong>Dalım</strong>'ı yazın.</li>
+<li>Açılar 0–360, eğim ve dalım 0–90 olmalıdır. Değerler <strong>gerçek kuzeye göre</strong> girilir.</li>
+<li><strong>Tamam</strong>'a, sonra <strong>Kaydet</strong>'e dokunun.</li>
+</ol>
+<p><strong>Sağ el kuralı:</strong> doğrultuya baktığınızda eğim yönü sağınızda kalır, yani eğim yönü doğrultudan 90° büyüktür. Örneğin doğrultu 112° ise eğim yönü 202°'dir; <em>112/12</em> ile <em>202/12</em> aynı tabakayı anlatır.</p>
+<h3>Gösterim şekli</h3>
+<p><strong>Ayarlar</strong> &gt; <strong>Ölçüm gösterimi</strong>'nden ölçümlerin <strong>Doğrultu/eğim</strong> (112/12) ya da <strong>Eğim yönü/eğim</strong> (202/12) olarak yazılmasını seçersiniz. Kayıtlı ölçüm değişmez, yalnız yazılışı değişir.</p>
+<h3>Ölçümü sonradan düzeltmek ya da silmek</h3>
+<p>Ölçüm noktasını seçip <strong>Düzenle</strong>'ye dokunun. <strong>Yapısal ölçümler</strong> bölümünde ölçüme dokunursanız değerleri, güveni ve notu düzeltebilir; yanındaki çöp simgesiyle silebilirsiniz. Ölçümün fotoğrafları da bu ekrandadır.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-oge.webp" alt="Ö-02 ölçüm öğesinin ekranı: eklenmiş fotoğraf ve ölçüm listesi" width="432" height="960" loading="lazy"><figcaption>Ölçüm öğesi: fotoğraf ve ölçüm listesi</figcaption></figure></div>
+<h3>Ölçüm türleri ve kayıt</h3>
+<p>Mostra on ölçüm türü tanır: <strong>Tabaka</strong>, <strong>Devrik tabaka</strong>, <strong>Foliasyon</strong>, <strong>Klivaj</strong>, <strong>Eklem</strong>, <strong>Fay düzlemi</strong>, <strong>Damar</strong>, <strong>Lineasyon</strong>, <strong>Kıvrım ekseni</strong>, <strong>Diğer</strong>. Telefonla ölçerken şu an düzlemler <strong>Tabaka</strong>, çizgisel ölçümler <strong>Lineasyon</strong> olarak kaydedilir. Stereonet ve dışa aktarmadaki tür süzgeçleri bu türlere göre çalışır.</p>
+<h3>İyi ölçüm için ipuçları</h3>
+<aside class="guide-tip"><ul>
+<li>Telefonu düz bir yüzeye yaslayın. Kaya yüzeyi pürüzlüyse telefonu doğrudan kayaya değil, kayaya dayadığınız düz bir levhaya (örneğin sert bir harita tahtasına) yaslayın.</li>
+<li>Manyetik ortamdan uzak durun: araç, kaya çekici, metal nesneler, mıknatıslı telefon kılıfı ve kapakları pusulayı şaşırtır. Ölçerken çekici elinizden bırakın, araçtan birkaç metre uzaklaşın.</li>
+<li>Telefonu ölçüm sırasında sallamayın; ekranın <em>Sabit</em> yazısını bekleyin.</li>
+<li>Şüpheli bir değerde aynı yüzeyi iki ya da üç kez ölçüp karşılaştırın; kuşkunuz sürerse pusulayı kalibre edin.</li>
+<li>Başlamadan önce ölçüm ayarlarında manyetik sapmanın doğru göründüğüne bakın.</li>
+</ul></aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="stereonet" class="guide-sec">
+<h2>Stereonet</h2>
+<p>Stereonet, açık projedeki bütün yapısal ölçümleri tek bir diyagramda gösterir; ölçümlerin nasıl dağıldığını bir bakışta görürsünüz.</p>
+<h3>Açmak ve okumak</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>Stereonet</strong>'e dokunun.</li>
+<li>Diyagram bir <strong>Schmidt eş alan ağıdır</strong> (alt yarıküre). Düzlemler <strong>kutup</strong> noktası, çizgisel ölçümler <strong>üçgen</strong> olarak çizilir. Üstte kaç ölçümün gösterildiği yazar.</li>
+<li><strong>Büyük daireler</strong> anahtarını açarsanız düzlemlerin kendileri de daire yayları olarak çizilir.</li>
+<li>Altta ölçüm türü çipleri (sayılarıyla, örneğin <em>Tabaka (4)</em>) bulunur. Bir çipe dokunarak o türü diyagramdan çıkarıp geri getirebilirsiniz.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/stereonet.webp" alt="Stereonet ekranı: Schmidt eş alan ağı, alt yarıküre, 8 ölçüm, Büyük daireler açık, Tabaka, Eklem, Fay düzlemi ve Lineasyon filtreleri" width="432" height="960" loading="lazy"><figcaption>Stereonet: kutuplar, büyük daireler ve tür filtreleri</figcaption></figure></div>
+<aside class="guide-tip"><strong>İpucu:</strong> Ölçümleri başka bir programda (örneğin Dips) işlemek için <a href="#disa-aktarma">Dışa aktarma</a> bölümündeki <strong>Yapısal ölçümler (CSV)</strong> seçeneğini kullanın: her ölçüm bir satırdır.</aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="fotograflar" class="guide-sec">
+<h2>Fotoğraflar</h2>
+<p>Her öğeye ve her ölçüm noktasına fotoğraf ekleyebilirsiniz.</p>
+<h3>Fotoğraf eklemek</h3>
+<ol class="guide-steps">
+<li>Öğeyi seçip <strong>Düzenle</strong>'ye dokunun (ölçüm ekranında da aynı bölüm vardır).</li>
+<li><strong>Fotoğraflar</strong> bölümünde <strong>Kamera</strong> ya da <strong>Galeri</strong>'ye dokunun.</li>
+<li><strong>Kamera</strong> ile çekerseniz Mostra'nın kendi kamerası açılır. Deklanşöre bastığınız anda kameranın baktığı <strong>yön</strong> ve eğimi kaydedilir; küçük resmin üstünde yön yazar. Mostra fotoğrafının hangi yöne çekildiği sahada önemlidir.</li>
+<li><strong>Galeri</strong>'den telefondaki bir fotoğrafı seçebilirsiniz.</li>
+</ol>
+<p>Ölçüm ekranında eklediğiniz fotoğraflar, ölçüm kaydedilince o ölçüm noktasına bağlanır.</p>
+<h3>Fotoğrafı tam ekran görmek, silmek</h3>
+<ul>
+<li>Küçük resme dokunun: fotoğraf tam ekran açılır, üstte <strong>Yön</strong> ve eğim yazar. İki parmakla yakınlaştırabilirsiniz.</li>
+<li>Sağ üstteki çöp simgesi fotoğrafı siler; önce onay ister ve silme geri alınamaz.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/foto.webp" alt="Basamak aynası B-1 öğesinin düzenleme ekranında eklenmiş fotoğraf; küçük resimde çekim yönü yazıyor" width="432" height="960" loading="lazy"><figcaption>Öğeye eklenmiş fotoğraf (yönüyle birlikte)</figcaption></figure></div>
+<aside class="guide-tip"><strong>İpucu:</strong> Yönü kaydetmek için fotoğrafı <strong>Kamera</strong> düğmesiyle çekin. Fotoğraflar yedeğe de girer (<a href="#yedekleme">Yedekleme</a>).</aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="rota" class="guide-sec">
+<h2>Rota kaydı</h2>
+<p><strong>Rota</strong>, yürüdüğünüz yolu GPS ile kaydeder. Ekran kapalıyken ve uygulama arka plandayken de sürer. Bitirdiğinizde yol, klasörünüze bir çizgi (iz) olarak eklenir. Tek bir yeri işaretlemek için <strong>Nokta</strong> aracını kullanın.</p>
+<h3>Kaydı başlatmak</h3>
+<ol class="guide-steps">
+<li>Alttaki araç çubuğunda <strong>Rota</strong>'ya dokunun.</li>
+<li>İlk seferde <strong>Rota kaydı</strong> açıklaması çıkar; <strong>Kaydı başlat</strong>'a dokunun.</li>
+<li>İstenirse konum iznini ve bildirim iznini verin. Kayıt sürerken bildirim alanında <em>Mostra iz kaydediyor</em> yazar.</li>
+<li>Yürümeye başlayın. Üstte <strong>İz kaydediliyor</strong> paneli çıkar: kat edilen mesafe, süre, toplam yükselme ve alçalma (metre) ve GPS doğruluğu.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/rota-giris.webp" alt="“Rota kaydı” açıklama penceresi ve Kaydı başlat düğmesi" width="432" height="960" loading="lazy"><figcaption>İlk seferde çıkan açıklama</figcaption></figure><figure><img src="/img/kilavuz/rota.webp" alt="Rota kaydı sürerken üstteki panel: İz kaydediliyor, 522 m, 00:22, yükselme ve alçalma, GPS doğruluğu, duraklat ve Bitir düğmeleri" width="432" height="960" loading="lazy"><figcaption>Kayıt sürerken üst panel</figcaption></figure></div>
+<h3>Duraklatmak ve bitirmek</h3>
+<ul>
+<li><strong>Duraklat</strong>: molada kaydı durdurur (<em>Kayıt duraklatıldı</em>). <strong>Sürdür</strong> ile devam edersiniz.</li>
+<li><strong>Bitir</strong>: <em>İz kaydı bitirilsin mi?</em> diye sorar. Onaylarsanız yol klasörünüze çizgi olarak eklenir ve düzenleme ekranı açılır; adı (varsayılan <em>İz 2026-…</em>) ve rengi değiştirebilirsiniz. Çok kısa bir iz kaydedilmez.</li>
+</ul>
+<h3>Pil ipucu</h3>
+<aside class="guide-tip"><strong>Dikkat:</strong> Bazı telefonlar (Xiaomi, Samsung ve başkaları) pil tasarrufu için arka plandaki uygulamayı durdurabilir ve kayıt yarıda kesilebilir. Uzun yürüyüşlerden önce Mostra'yı pil kısıtlamasından muaf tutun: telefonun Ayarlar bölümünde Uygulamalar &gt; Mostra &gt; Pil (adlar telefona göre değişir) yolunu izleyip kısıtlamayı kaldırın.</aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="olcum" class="guide-sec">
+<h2>Mesafe ve alan ölçmek</h2>
+<p>Cetvel aracı, haritada iki nokta arasındaki mesafeyi ve çevrelenen alanı ölçer. İsterseniz sonucu bir öğe olarak kaydedebilirsiniz.</p>
+<ol class="guide-steps">
+<li>Sağdaki <strong>cetvel</strong> düğmesine (<strong>Ölç</strong>) dokunun.</li>
+<li>Köşelere sırayla dokunun (ya da artı imleçle <strong>+</strong>). Her parçanın uzunluğu haritada yazar; üstteki kartta imlece olan mesafe ve yön (kerteriz) görünür.</li>
+<li>Alan da istiyorsanız alttaki <strong>Alan</strong> düğmesini açın (en az 3 köşe gerekir).</li>
+<li><strong>Tamam</strong>'a dokunun.</li>
+<li>Sonuç penceresinde <strong>Uzunluk</strong>; alan ölçtüyseniz <strong>Çevre</strong> ve <strong>Alan</strong> (birkaç birimle) yazar.</li>
+<li>İşiniz bittiyse <strong>Kapat</strong>'a dokunun. Sonucu saklamak istiyorsanız <strong>Öğe olarak kaydet</strong>'e dokunun: çizgi ya da alan olarak klasörünüze eklenir.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-alan.webp" alt="Ölçüm aracı: 5 köşeli bir alan, kenar uzunlukları, toplam 4,61 km, alan 1,37 km² ve Tamam düğmesi" width="432" height="960" loading="lazy"><figcaption>Ölçüm aracı: kenar uzunlukları, uzunluk ve alan</figcaption></figure></div>
+<p>Çizim araçlarının (<strong>Geri al</strong>, <strong>İleri al</strong>, <strong>Serbest el</strong>, <strong>Köşeye yapış</strong>) hepsi burada da vardır; ayrıntıları <a href="#cizim">Çizim</a> bölümünde bulabilirsiniz. Ölçümler GPS değil, haritaya koyduğunuz köşelere dayanır.</p>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="koordinatlar" class="guide-sec">
+<h2>Koordinatlar</h2>
+<h3>Koordinat çubuğu</h3>
+<p>Ekranın altındaki koordinat çubuğu, <strong>artı imlecin altındaki noktanın</strong> koordinatını gösterir. Solda sistemin adı (örneğin <em>WGS84</em>), sağda GPS doğruluğu (örneğin <em>±5 m</em>) ve harita yakınlığı (<em>z14.4</em>) yazar.</p>
+<ul>
+<li><strong>Dokunun:</strong> koordinat panoya kopyalanır. Projeksiyonlu sistemlerde sistem adı da kopyalanır (ED50 mi, TUREF mi, hangi dilim olduğu belli olsun diye).</li>
+<li><strong>Basılı tutun</strong> (ya da sistem adı etiketine dokunun): koordinat biçimi seçimi açılır.</li>
+</ul>
+<h3>Koordinat biçimini seçmek</h3>
+<ol class="guide-steps">
+<li>Koordinat çubuğuna basılı tutun.</li>
+<li>Listeden biçimi seçin: <strong>Derece (WGS84)</strong>, <strong>Derece-dakika-saniye</strong>, <strong>UTM (WGS84)</strong>, <strong>ED50 UTM</strong>, <strong>WGS84 / Pseudo-Mercator (metre)</strong>. <strong>Diğerleri</strong>'ne dokunursanız <strong>Derece-ondalık dakika</strong>, <strong>TUREF / ITRF96 TM 3°</strong> ve <strong>ED50 TM 3°</strong> de açılır. Her satırda geçerli konumun o biçimdeki karşılığı yazar.</li>
+<li>UTM ve TM biçimlerinde <strong>dilim</strong> konuma göre kendiliğinden seçilir (<strong>Otomatik</strong>). İki dilimin sınırında çalışıyorsanız bütün noktalar aynı dilimde okunsun diye bir dilimi (örneğin <em>Dilim 36</em> ya da <em>TM30</em>) sabitleyin ve <strong>Tamam</strong>'a dokunun.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/koordinat.webp" alt="Koordinat biçimi seçimi: ED50 UTM, Derece (WGS84), WGS84 / Pseudo-Mercator, UTM (WGS84), Derece-dakika-saniye ve Diğerleri" width="432" height="960" loading="lazy"><figcaption>Koordinat biçimi seçimi</figcaption></figure></div>
+<p>Projeksiyonlu koordinatlar Türkiye'deki harita geleneğine göre <strong>Sağa (Y)</strong> ve <strong>Yukarı (X)</strong> olarak yazılır. Seçtiğiniz biçim seçim kartında da kullanılır. Varsayılan biçimi <strong>Ayarlar</strong>'dan da belirleyebilirsiniz.</p>
+<h3>Koordinata git</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>Koordinata git</strong>'e dokunun.</li>
+<li><strong>Koordinat sistemi</strong>ni seçin. Liste, haritanın bulunduğu yere uygun sistemlerle başlar.</li>
+<li>WGS84'te <strong>Enlem, boylam</strong> alanına yazın: <em>39.92077, 32.85411</em> ya da <em>39°55'14.8"N 32°51'14.8"E</em>. Projeksiyonlu sistemde <strong>Sağa değer (Y / Doğu), m</strong> ve <strong>Yukarı değer (X / Kuzey), m</strong> alanlarını doldurun.</li>
+<li><strong>Git</strong>'e dokunun. Harita o koordinata gider. Okunamayan ya da seçilen dilimin çok dışında kalan bir değer yazarsanız uygulama uyarır; dilimi ve Y/X sırasını kontrol edin.</li>
+</ol>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="altliklar" class="guide-sec">
+<h2>Harita türleri ve altlık kaynakları</h2>
+<p><strong>Altlık</strong>, üzerine çizim yaptığınız zemin haritadır: uydu görüntüsü, yol haritası, topoğrafik harita…</p>
+<h3>Harita türünü değiştirmek</h3>
+<ol class="guide-steps">
+<li>Sağ üstteki <strong>katman</strong> düğmesine dokunun. <strong>Harita türü</strong> sayfası açılır.</li>
+<li>Bir satıra dokunun. Satırlar gruplanmıştır:
+  <ul>
+  <li><strong>Uydu</strong>: <em>Esri World Imagery</em> ve <em>Esri World Imagery + yollar ve adlar</em> (hibrit: uydu görüntüsü üstünde yollar, sınırlar ve yer adları).</li>
+  <li><strong>Yol</strong>: OpenFreeMap (Liberty, Bright, Positron), OpenStreetMap, Esri Streets, Esri Light Gray.</li>
+  <li><strong>Topoğrafik</strong>: Esri Outdoor, OpenTopoMap (eş yükselti eğrileri).</li>
+  <li><strong>Diğer</strong>: kendi eklediğiniz kaynaklar.</li>
+  <li><strong>Bindirmeler</strong>: altlığın üstüne eklenen saydam katmanlar (örneğin Esri World Hillshade tepe gölgesi ya da kendi eklediğiniz jeoloji haritası). Açıp kapatabilir, <strong>Opaklık</strong> kaydırıcısıyla saydamlığını ayarlayabilirsiniz.</li>
+  </ul>
+</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/altlik.webp" alt="Harita türü sayfası: Uydu başlığı altında Esri World Imagery ve Esri World Imagery + yollar ve adlar; kullanım dışı haritalar nedenleriyle birlikte soluk gösterilir" width="432" height="960" loading="lazy"><figcaption>Harita türü sayfası</figcaption></figure><figure><img src="/img/kilavuz/topo.webp" alt="Aynı alan OpenTopoMap topoğrafik altlığında: eş yükselti eğrileri görünüyor" width="432" height="960" loading="lazy"><figcaption>Topoğrafik altlık (OpenTopoMap): eş yükselti eğrileri</figcaption></figure></div>
+<p>Bazı haritalar soluk görünür ve <strong>Şu an kullanım dışı</strong> yazar; altında nedeni açıklanır (örneğin Google'ın şartlarının uygulamada doğrudan kullanıma izin vermemesi, ya da haritanın yalnız Fransa'yı veya İspanya'yı kapsaması). Mostra yalnızca kullanım şartlarının izin verdiği kaynakları açar.</p>
+<h3>Altlık kaynakları</h3>
+<p>Menüden <strong>Altlık kaynakları</strong>'nı ya da Harita türü sayfasındaki <strong>Kaynakları yönet</strong>'i açın.</p>
+<ul>
+<li><strong>Uygulamayla gelenler</strong>: her satırda iki ifadeden biri yazar: <strong>Çevrimdışı indirilebilir</strong> (alanı önceden indirebilirsiniz) ya da <strong>Yalnız gezdikçe önbellek</strong> (yalnız gezdiğiniz yerler telefona kaydolur). Esri satırlarında bir <strong>anahtar</strong> simgesi bulunur (<a href="#esri-anahtari">Kendi Esri anahtarınız</a>).</li>
+<li><strong>Eklediklerim</strong>: sizin eklediğiniz kaynaklar; satırın sağındaki çöp simgesiyle silinir (önbelleği de silinir).</li>
+<li><strong>Gezdikçe önbelleği temizle</strong>: gezerken biriken haritaları siler; indirdiğiniz bölgeler silinmez.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/kaynaklar.webp" alt="Altlık kaynakları listesi: uygulamayla gelen kaynaklar, her birinde Çevrimdışı indirilebilir ya da Yalnız gezdikçe önbellek yazısı ve Kaynak ekle düğmesi" width="432" height="960" loading="lazy"><figcaption>Altlık kaynakları listesi</figcaption></figure></div>
+<h3>Kendi kaynağınızı eklemek</h3>
+<p>Kurumunuzun ya da bir sağlayıcının harita sunucusunu (XYZ, TMS ya da WMS) ekleyebilirsiniz.</p>
+<ol class="guide-steps">
+<li>Kaynaklar sayfasında <strong>Kaynak ekle</strong>'ye dokunun.</li>
+<li>Sayfanın başındaki uyarıyı okuyun: kaynağın kullanım şartlarına uymak sizin sorumluluğunuzdadır; bazı sağlayıcılar (örneğin Google, Esri) karoların toplu indirilip saklanmasına izin vermez.</li>
+<li><strong>Ad</strong> yazın, <strong>Tür</strong>'ü seçin (<strong>Uydu / ortofoto</strong>, <strong>Yol haritası</strong>, <strong>Topoğrafik</strong>, <strong>Bindirme (jeoloji haritası vb.)</strong>, <strong>Diğer</strong>) ve <strong>Biçim</strong>'i seçin (<strong>XYZ / TMS</strong> ya da <strong>WMS</strong>).</li>
+<li>XYZ / TMS için <strong>Adres şablonu</strong>nu yazın. Adreste kullanılabilen yer tutucular: <code>{z} {x} {y}</code>, <code>{-y}</code>, <code>{s}</code>, <code>{q}</code>, <code>{bbox}</code>, <code>{key}</code>. Adres <em>http</em> ile başlamalıdır. WMS için <strong>WMS adresi</strong>, <strong>Katman adları (virgülle)</strong> ve <strong>Görüntü biçimi</strong>'ni yazın.</li>
+<li>Gerekirse <strong>Alt alan adları</strong> (<code>{s}</code> için), <strong>Anahtar</strong> (<code>{key}</code> için), <strong>En büyük zoom</strong>, <strong>TMS satır düzeni (y ters)</strong> ve <strong>Atıf metni</strong>'ni doldurun.</li>
+<li><strong>Dene</strong>'ye dokunun: uygulama bir karo getirmeyi dener ve <em>Karo geldi</em> ya da <em>Karo alınamadı</em> der. Çalışmıyorsa adresi gözden geçirin.</li>
+<li>Kaydedin. Kaynak <strong>Harita türü</strong> sayfasında <strong>Diğer</strong> (ya da seçtiğiniz tür) altında görünür.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/kaynak-ekle.webp" alt="Kaynak ekle formu: kullanım şartları uyarısı, ad, tür, biçim, adres şablonu, alt alan adları, anahtar, en büyük zoom, TMS satır düzeni, atıf metni ve Dene düğmesi" width="432" height="960" loading="lazy"><figcaption>Kaynak ekle formu</figcaption></figure></div>
+<p><strong>MBTiles</strong> ve <strong>GeoTIFF</strong> dosyalarını kaynak olarak eklemek için <a href="#cevrimdisi">İnternetsiz harita</a> bölümüne bakın.</p>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="esri-anahtari" class="guide-sec">
+<h2>Kendi Esri anahtarınız</h2>
+<p>Esri haritaları (uydu, sokak, arazi, tepe gölgesi) uygulamanın kendi anahtarıyla çalışır; bir şey yapmanız gerekmez. İsterseniz ücretsiz bir Esri hesabı açıp kendi anahtarınızı girebilirsiniz; o zaman harita kullanımı kendi hesabınıza yazılır. Esri'nin ücretsiz katmanı ayda 2 milyon harita karosu içerir; bir kişinin saha kullanımına fazlasıyla yeter. Anahtarınız yalnız bu telefonda saklanır.</p>
+<aside class="guide-tip"><strong>İpucu:</strong> Bu adımları bilgisayarda yapmak daha kolaydır. Anahtarı kendinize e-postayla ya da mesajla gönderip telefonda kopyalayabilirsiniz. Adımlar Esri'nin Kasım 2026'daki Türkçe arayüzüne göre yazılmıştır; Esri sayfaları değişmiş olabilir.</aside>
+<h3>Anahtar penceresini açmak</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>Altlık kaynakları</strong>'nı açın.</li>
+<li><strong>Uygulamayla gelenler</strong> listesinde bir Esri satırındaki <strong>anahtar</strong> simgesine (<strong>Anahtar</strong>) dokunun. <strong>Esri anahtarı</strong> penceresi açılır; hangi anahtarın kullanıldığı satırda <em>Uygulamanın anahtarı</em> ya da <em>Kendi anahtarınız</em> diye yazar.</li>
+<li>Pencerede <strong>Anahtar nasıl alınır?</strong>'a dokunun. Mostra, aşağıdaki adımları tek tek gösteren bir rehber açar.</li>
+</ol>
+<h3>Anahtarı almak</h3>
+<ol class="guide-steps">
+<li><strong>Ücretsiz Esri hesabı açın.</strong> Rehberdeki <strong>Kayıt sayfasını aç</strong> düğmesi Esri'nin kayıt sayfasını açar (<code>location.arcgis.com</code>). Adınızı, soyadınızı ve e-posta adresinizi yazıp <strong>Devam</strong> (<em>Continue</em>) deyin. E-postanıza gelen bağlantıya dokunup hesabı etkinleştirin ve bir şifre belirleyin.</li>
+<li><strong>Giriş yapın.</strong> Hesabınızla giriş yapın. Hakkınızda soru soran sayfayı <strong>Şimdilik atla</strong> (<em>Skip for now</em>) ile geçebilirsiniz.</li>
+<li><strong>Anahtar oluşturmaya başlayın.</strong> Ana sayfada (<em>Dashboard</em>) <strong>Geliştirici kimlik bilgileri oluştur</strong> (<em>Create developer credentials</em>) düğmesine basın. Açılan pencerede <strong>API anahtarı kimlik bilgileri</strong>'ni (<em>API key credentials</em>) seçip <strong>İleri</strong> deyin.</li>
+<li><strong>Uygulama türünü seçin.</strong> <strong>Genel uygulama</strong> (<em>Public app</em>) seçili olsun, <strong>İleri</strong>. Sonraki adımda <strong>Öge erişimi yok</strong> (<em>No item access</em>) seçili olsun, yine <strong>İleri</strong>.</li>
+<li><strong>Altlık haritalarına izin verin.</strong> Ayrıcalıklar (<em>Privileges</em>) listesinde <strong>Konum servisleri</strong> altındaki <strong>Altlık Haritalar</strong> (<em>Basemaps</em>) anahtarını açın; yanında 2/2 yazar. Başka hiçbir şeyi açmanıza gerek yok. <strong>İleri</strong>.</li>
+<li><strong>Tarihi ve adı yazın.</strong> Geçerlilik sonu tarihini en ileri tarih (1 yıl sonrası) yapın ve bu tarihi bir yere not edin: o gün yeni anahtar almanız gerekir. Başlığa <em>Mostra</em> yazın, <strong>İleri</strong>, sonra oluşturun.</li>
+<li><strong>Anahtarı kopyalayın.</strong> <strong>API anahtarını şimdi oluşturun</strong> seçiliyken <strong>İleri</strong> deyin. Çıkan uzun anahtarı yanındaki kopyala düğmesiyle kopyalayın. <strong>Dikkat:</strong> anahtar yalnız bir kez gösterilir; kopyalamadan pencereyi kapatmayın.</li>
+<li><strong>Mostra'ya yapıştırın.</strong> Rehberin sonundaki <strong>Anahtarı yapıştır</strong> düğmesine basın (ya da <strong>Esri anahtarı</strong> penceresini açın), <strong>Panodan yapıştır</strong> ile yapıştırın ve <strong>Kaydet</strong> deyin.</li>
+</ol>
+<p>Uygulamanın anahtarına dönmek isterseniz <strong>Esri anahtarı</strong> penceresindeki kutuyu boşaltıp <strong>Kaydet</strong>'e dokunun.</p>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="cevrimdisi" class="guide-sec">
+<h2>İnternetsiz harita</h2>
+<p>Sahada internet çekmeyebilir. Gideceğiniz alanın haritasını önceden indirin; Mostra, indirilmiş haritayı internet olmadan gösterir. Çizimleriniz, ölçümleriniz ve fotoğraflarınız zaten telefonunuzdadır; internet olmadan da çalışırlar.</p>
+<h3>Alan indirmek</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>Çevrimdışı haritalar</strong>'ı açın.</li>
+<li>Sağ alttaki <strong>Alan indir</strong>'e dokunun.</li>
+<li><strong>İndirilecek alan</strong> ekranında haritayı kaydırıp yakınlaştırarak indirmek istediğiniz alanı çerçeveye sığdırın.</li>
+<li><strong>Bölge adı</strong> yazın.</li>
+<li><strong>Zoom aralığı</strong>'nı seçin (örneğin 12–17). En büyük zoom ne kadar yüksekse harita o kadar ayrıntılı, ama indirme o kadar büyük olur.</li>
+<li>İndirmek istediğiniz kaynağı işaretleyin. Ekranda <em>… karo · yaklaşık … MB</em> gibi bir tahmin görünür. <em>Alan çok büyük</em> uyarısı çıkarsa alanı ya da zoom aralığını küçültün. Hazır OpenFreeMap haritalarında tek indirme için üst sınır vardır (en çok 3000 karo); aşılırsa alanı birkaç bölgeye bölün.</li>
+<li><strong>İndir</strong>'e dokunun.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/cevrimdisi.webp" alt="Çevrimdışı haritalar ekranı: indirilen bölgeler, Harita dosyaları (MBTiles, GeoTIFF) yükleme, Depolama ve Alan indir düğmesi" width="432" height="960" loading="lazy"><figcaption>Çevrimdışı haritalar ekranı</figcaption></figure><figure><img src="/img/kilavuz/indir.webp" alt="İndirilecek alan ekranı: çerçeve, bölge adı, zoom aralığı 12–17, kaynak seçimi, karo sayısı tahmini ve İndir düğmesi" width="432" height="960" loading="lazy"><figcaption>İndirilecek alan: çerçeve, zoom aralığı, tahmin</figcaption></figure></div>
+<p>Kullanım şartları nedeniyle indirilemeyen kaynaklar ekranda ayrıca sıralanır: bunlar yalnız gezdikçe önbelleğe girer. Uydu görüntüsü (Esri World Imagery), OpenTopoMap ve OpenStreetMap da bu gruptadır. Yani uydu görüntüsünü internetsiz görmek için sahaya çıkmadan önce internet varken o bölgeyi gezin (önbellek sınırı <a href="#ayarlar">Ayarlar</a>'da) ya da kendi MBTiles/GeoTIFF dosyanızı yükleyin.</p>
+<h3>İndirmeyi yönetmek</h3>
+<p>İndirilen bölgeler <strong>İndirilen bölgeler</strong> altında listelenir. Durum şöyle yazar: <em>Sırada</em>, <em>İniyor %…</em>, <em>Duraklatıldı</em>, <em>Tamam</em>, <em>Bazı karolar inmedi</em>, <em>Başarısız</em>.</p>
+<ul>
+<li><strong>Duraklat</strong> / <strong>Sürdür</strong>: indirmeyi durdurur ya da devam ettirir.</li>
+<li><strong>Haritada göster</strong>: haritayı o bölgeye götürür.</li>
+<li>Çöp simgesi: bölgeyi ve yalnız ona ait karoları siler.</li>
+</ul>
+<h3>MBTiles ve GeoTIFF yüklemek</h3>
+<p>Ortofoto, jeoloji haritası ya da drone mozaiğiniz varsa telefona yükleyebilirsiniz.</p>
+<ol class="guide-steps">
+<li><strong>Çevrimdışı haritalar</strong> ekranında <strong>Harita dosyaları (MBTiles, GeoTIFF)</strong> bölümüne inin.</li>
+<li><strong>Harita dosyası yükle</strong>'ye dokunun ve dosyayı seçin (<code>.tif</code>, <code>.tiff</code> ya da <code>.mbtiles</code>).</li>
+<li><strong>Bu dosya ne olarak kullanılsın?</strong> sorusunda türü seçin (örneğin uydu / ortofoto ya da bindirme).</li>
+<li>Dosya hazırlanır. GeoTIFF telefonda karolara bölünür; büyük dosyalarda birkaç dakika sürebilir. Bitince haritayı dosyanın kapsadığı yere götürür ve dosya <strong>Altlık kaynakları</strong>'nda görünür.</li>
+</ol>
+<p>GeoTIFF'in konum bilgisi taşıması ve WGS84, UTM ya da TUREF TM gibi uygulamanın okuyabildiği bir sistemde olması gerekir; değilse uygulama bunu söyler. Çok büyük GeoTIFF'ler için QGIS'te <em>Generate XYZ tiles (MBTiles)</em> aracıyla MBTiles üretip onu yükleyin.</p>
+<h3>Depolama</h3>
+<p>Ekranın altındaki <strong>Depolama</strong> bölümü, <strong>İndirilen bölgeler</strong>in ve <strong>Gezdikçe önbellek</strong>in ne kadar yer tuttuğunu gösterir. Gezdikçe önbelleğe dokunarak temizleyebilirsiniz; indirdiğiniz bölgeler silinmez.</p>
+<h3>Yalnız çevrimdışı ve Ekranı açık tut</h3>
+<ul>
+<li><strong>Yalnız çevrimdışı</strong> (menüde ya da Ayarlar'da): açıkken Mostra internete hiç çıkmaz, yalnız cihazdaki karoları gösterir. Haritanın üstünde çevrimdışı etiketi görünür.</li>
+<li><strong>Ekranı açık tut</strong> (menüde ya da Ayarlar'da): ekran kendiliğinden kapanmaz. Ölçüm ve çizim sırasında işe yarar, ama pili daha çok harcar.</li>
+</ul>
+<aside class="guide-tip"><strong>İpucu:</strong> Sahaya çıkmadan önce evde ya da internet olan yerde indirin. İndirmeden sonra haritayı çevrimdışı açıp yoklayın.</aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="ice-aktarma" class="guide-sec">
+<h2>İçe aktarma</h2>
+<p>Ofiste hazırladığınız noktaları, sınırları ve haritaları sahaya getirebilirsiniz.</p>
+<h3>Açılabilen biçimler</h3>
+<ul>
+<li><strong>Öğe olarak:</strong> KML, KMZ, GPX, GeoJSON, CSV/TXT, NCN (Netcad nokta listesi), DXF, Shapefile (zip).</li>
+<li><strong>Harita olarak:</strong> MBTiles, GeoTIFF (öğe değil, altlık ya da bindirme olarak eklenir; <a href="#cevrimdisi">İnternetsiz harita</a>).</li>
+</ul>
+<h3>Dosyayı aktarmak</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>İçe aktar</strong>'a dokunun ve dosyayı seçin.</li>
+<li>Dosya koordinat sistemini yazmıyorsa (DXF ve nokta listeleri gibi) <strong>koordinat sistemini</strong> sorar. Dosya hangi sistemde hazırlandıysa onu seçin; emin değilseniz hazırlayana sorun. GPS ve uluslararası veriler çoğunlukla WGS84 / UTM'dir; Türkiye'de güncel harita ve kadastro TUREF / TM (3°), eski paftalar ED50'dir.</li>
+<li>Bir özet çıkar: <em>… öğe, … klasör</em>. Okunamayan kayıtlar varsa uyarı yazar; onlar atlanır.</li>
+<li><strong>Aktar</strong>'a dokunun. Dosyadaki her şey, açık projeye <strong>dosya adıyla yeni bir klasör</strong> olarak eklenir; haritanız dosyanın kapsadığı yere gider.</li>
+</ol>
+<h3>Dikkat edilecekler</h3>
+<ul>
+<li><strong>Shapefile</strong>'ı <code>.shp</code>, <code>.dbf</code> ve <code>.prj</code> dosyalarıyla birlikte tek bir zip olarak seçin.</li>
+<li>NetCAD <strong>.NCZ</strong> ve AutoCAD <strong>.DWG</strong> dosyaları açılamaz. NetCAD'de dosyayı NCN (nokta listesi) ya da DXF olarak, AutoCAD'de DXF olarak kaydedip onu yükleyin.</li>
+<li>Dosya açılamazsa uygulama nedenini yazar (bozuk dosya, tanınmayan dosya türü gibi).</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="disa-aktarma" class="guide-sec">
+<h2>Dışa aktarma</h2>
+<p>Sahada topladığınız verileri ofiste QGIS, AutoCAD, Netcad, Google Earth ya da Excel'de açmak için dosyaya dönüştürürsünüz.</p>
+<h3>Neyi aktaracağınızı seçmek</h3>
+<ul>
+<li><strong>Bütün proje:</strong> menüden <strong>Dışa aktar</strong>.</li>
+<li><strong>Tek klasör:</strong> klasörün üç nokta menüsünden <strong>Dışa aktar</strong>.</li>
+<li><strong>Seçtiğiniz öğeler:</strong> Klasörler ekranında öğeleri seçin, üstteki <strong>Dışa aktar</strong> simgesine dokunun.</li>
+</ul>
+<h3>Adımlar</h3>
+<ol class="guide-steps">
+<li>Dışa aktarma sayfasını açın.</li>
+<li>Gerekirse en üstteki <strong>Koordinat sistemi</strong> satırına dokunup sistemi değiştirin (örneğin <em>TUREF / TM30</em>). DXF, Shapefile, Excel, CSV ve nokta listeleri bu sistemde yazılır.</li>
+<li>İstediğiniz biçime dokunun.</li>
+<li><em>Dosya hazır</em> yazınca <strong>Paylaş</strong> (e-posta, mesaj, başka uygulama) ya da <strong>Cihaza kaydet</strong>'i seçin.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/disa-aktar.webp" alt="Dışa aktar sayfası: koordinat sistemi TUREF/TM30; Harita ve CBS grubunda KMZ, QGIS paketi, Shapefile, KML, GPX, GeoJSON; CAD ve ölçüm grubunda DXF ve Netcad" width="432" height="960" loading="lazy"><figcaption>Dışa aktar sayfası</figcaption></figure></div>
+<h3>Biçimler</h3>
+<p><strong>Harita ve CBS</strong></p>
+<ul>
+<li><strong>KMZ</strong>: Google Earth ve QGIS; klasörler, renkler, ikonlar ve etiketlerle.</li>
+<li><strong>QGIS paketi (GeoPackage)</strong>: QGIS'te kesikli çizgiler, jeolojik süsler, ikonlar ve etiketler stiliyle birlikte açılır.</li>
+<li><strong>Shapefile</strong>: ArcGIS, QGIS ve kurumların istediği biçim; nokta, çizgi ve alan katmanları öznitelikleriyle (zip).</li>
+<li><strong>KML</strong>: tek dosya; ikonlar Google iğnesi olarak.</li>
+<li><strong>GPX</strong>: GPS cihazları ve navigasyon uygulamaları.</li>
+<li><strong>GeoJSON</strong>: web haritaları ve yazılımlar.</li>
+</ul>
+<p><strong>CAD ve ölçüm</strong></p>
+<ul>
+<li><strong>DXF</strong>: AutoCAD, Netcad ve maden yazılımları; klasörler katman, adlar yazı olur.</li>
+<li><strong>Netcad nokta listesi (TXT)</strong>: ad, Y (doğu), X (kuzey), Z; çizgi ve alanların köşeleri de dahildir (aplikasyon için).</li>
+<li><strong>Nokta listesi PNEZD (CSV)</strong>: Civil 3D, total station ve GNSS cihazları için (No, Kuzey, Doğu, Kot, Açıklama).</li>
+</ul>
+<p><strong>Tablolar</strong></p>
+<ul>
+<li><strong>Excel (XLSX)</strong>: rapor için tablo; koordinatlar, uzunluk, alan ve öznitelikler, yapısal ölçümler ayrı sayfada.</li>
+<li><strong>CSV</strong>: düz tablo; koordinatlar (seçili sistemde de), öznitelikler, WKT.</li>
+<li><strong>Yapısal ölçümler (CSV)</strong>: Dips, Stereonet ve benzeri programlar için; her ölçüm bir satır: doğrultu (sağ el kuralı), eğim, eğim yönü, dalım.</li>
+</ul>
+<p>Seçtiğiniz kapsamda bu biçime uygun bir şey yoksa (örneğin hiç yapısal ölçüm yoksa) uygulama <em>Bu biçimde aktarılacak bir şey yok</em> der.</p>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="yedekleme" class="guide-sec">
+<h2>Yedekleme</h2>
+<p>Telefon kaybolursa, bozulursa ya da değiştirirseniz verilerinizi yedekten geri getirebilirsiniz. Verileriniz yalnız telefonunuzda durduğu için düzenli yedek almak önemlidir.</p>
+<h3>Yedek almak</h3>
+<ol class="guide-steps">
+<li>Menüden <strong>Ayarlar</strong>'ı açın.</li>
+<li>En alta doğru <strong>Yedekleme</strong> bölümünde <strong>Yedek al</strong>'a dokunun. Projeler, klasörler, öğeler, ölçümler, fotoğraflar ve ikonlar tek bir zip dosyasında toplanır.</li>
+<li>İndirdiğiniz ya da yüklediğiniz harita dosyalarını (MBTiles) da yedeğe katmak isterseniz <strong>Yedek al</strong> satırının sağındaki katman simgesine (<strong>MBTiles dosyalarıyla birlikte</strong>) dokunun. Dosya çok büyüyebilir.</li>
+<li><em>Yedek hazır</em> yazınca <strong>Paylaş</strong> ya da <strong>Cihaza kaydet</strong>'i seçin.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/yedek.webp" alt="Ayarlar ekranının alt kısmı: Yedek al, Yedekten geri yükle ve Hakkında" width="432" height="960" loading="lazy"><figcaption>Ayarlar'ın altı: yedek al, geri yükle, hakkında</figcaption></figure></div>
+<h3>Yedekten geri yüklemek</h3>
+<ol class="guide-steps">
+<li><strong>Ayarlar</strong> &gt; <strong>Yedekten geri yükle</strong>'ye dokunun.</li>
+<li>Yedek zip dosyasını seçin. Bu bir Mostra yedeği değilse uygulama söyler.</li>
+<li>Yedeğin tarihi gösterilir ve onay istenir. Geri yükleme, <strong>bu cihazdaki projelerin yerini alır</strong>.</li>
+<li>İşlem bitince uygulama kapanır; yeniden açın.</li>
+</ol>
+<aside class="guide-tip"><strong>Öneri:</strong> Yedeği yalnız telefonda bırakmayın. Bilgisayarınıza, e-postanıza ya da kendi depolama hizmetinize kopyalayın; telefon kaybolursa yedek de kaybolmasın. Her saha gününün sonunda ve sahaya çıkmadan önce yedek almayı alışkanlık edinin.</aside>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="ayarlar" class="guide-sec">
+<h2>Ayarlar</h2>
+<p>Menüden <strong>Ayarlar</strong>'ı açın.</p>
+<ul>
+<li><strong>Dil</strong>: <em>Telefonun dili (otomatik)</em> ya da Türkçe, English, Français, Deutsch, Español. Seçmezseniz uygulama telefonun diliyle açılır; telefonunuzun dili uygulamadaki dillerden biri değilse İngilizce kullanılır.</li>
+<li><strong>Harita</strong> bölümü:
+  <ul>
+  <li><strong>Koordinat biçimi</strong>: koordinat çubuğunun varsayılan biçimi (<a href="#koordinatlar">Koordinatlar</a>).</li>
+  <li><strong>Gezdikçe önbellek sınırı</strong>: gezerken görülen haritaların telefonda en çok ne kadar yer kaplayacağı (256 MB ile 8 GB arası kaydırıcı). Sınır büyüdükçe daha çok yer kaplar; telefonunuzda boş yer azsa düşük tutun (çoğu kişiye 1 GB yeter). İndirdiğiniz bölgeler bu sınıra dahil değildir ve silinmez.</li>
+  <li><strong>Yalnız çevrimdışı</strong> ve <strong>Ekranı açık tut</strong> anahtarları (<a href="#cevrimdisi">İnternetsiz harita</a>).</li>
+  </ul>
+</li>
+<li><strong>Doğrultu / eğim</strong> bölümü:
+  <ul>
+  <li><strong>Ölçüm gösterimi</strong>: <em>Doğrultu/eğim</em> ya da <em>Eğim yönü/eğim</em> (<a href="#dogrultu-egim">Doğrultu ve eğim ölçmek</a>).</li>
+  <li><strong>Manyetik sapma</strong>: <em>Otomatik</em> (WMM2025) ya da kendi değeriniz.</li>
+  </ul>
+</li>
+<li><strong>Yedekleme</strong>: <strong>Yedek al</strong>, <strong>Yedekten geri yükle</strong> (<a href="#yedekleme">Yedekleme</a>).</li>
+<li><strong>Hakkında</strong>: sürüm, <strong>Harita verileri ve atıflar</strong> ve <strong>Açık kaynak lisansları</strong>.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/ayarlar.webp" alt="Ayarlar ekranı: Dil, Koordinat biçimi, Gezdikçe önbellek sınırı, Yalnız çevrimdışı, Ekranı açık tut, Ölçüm gösterimi ve Manyetik sapma" width="432" height="960" loading="lazy"><figcaption>Ayarlar</figcaption></figure></div>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="istek" class="guide-sec">
+<h2>İstek, şikâyet ve yardım</h2>
+<h3>Bize yazmak</h3>
+<p>Bir hata mı buldunuz, sahada eksik kalan bir şey mi var? Yazın; her mesajı okuyoruz.</p>
+<ul>
+<li><strong>Uygulamadan:</strong> menüde <strong>İstek ve şikâyet</strong>'e dokunun. Telefonun tarayıcısında sitedeki form açılır.</li>
+<li><strong>Siteden:</strong> <a href="/#istek">ana sayfadaki <strong>İstek ve şikâyetler</strong> formunu</a> doldurun.</li>
+</ul>
+<h3>Uygulama içi yardım</h3>
+<ul>
+<li><strong>Nasıl kullanılır?</strong> (menüde): temel düğmeleri anlatan kısa sayfalar. Üstteki <strong>Rehberi baştan başlat</strong> düğmesi, ilk açılışta gördüğünüz adım adım rehberi yeniden başlatır. Bu yardım ekranlarında, bu kılavuzun ilgili bölümüne giden <strong>Ayrıntılı kullanım kılavuzu</strong> düğmesi bulunur.</li>
+<li><strong>Düğme ipuçları:</strong> bir düğmenin üstüne basılı tutunca kısa bir açıklama çıkar.</li>
+<li><strong>Yenilikler:</strong> uygulama güncellenince <em>Mostra güncellendi</em> ekranı bir kez açılır ve yeni sürümde neler değiştiğini kısaca anlatır.</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+<section id="gorseller" class="guide-sec">
+<h2>Görseller hakkında</h2>
+<p>Ekran görüntüleri, gerçek bir yerde (Denizli Kocabaş traverten ocakları) kurgusal bir demo projeyle alındı; projedeki öğeler, ölçümler ve adlar örnektir.</p>
+<p>Uydu görüntüsü: Esri World Imagery (“Powered by Esri”).</p>
+<p>Topoğrafik altlık: OpenTopoMap (harita verisi © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, SRTM; harita stili © <a href="https://opentopomap.org/" rel="noopener">OpenTopoMap</a>, CC-BY-SA).</p>
+<p>Öğelere eklenen fotoğraflar Wikimedia Commons'tandır: <a href="https://commons.wikimedia.org/wiki/File:One_of_the_travertine_quarries_in_Denizli,_Turkey.jpg" rel="noopener">“One of the travertine quarries in Denizli, Turkey”</a> (Caner Komurcuoglu, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>) ve <a href="https://commons.wikimedia.org/wiki/File:Traverten_ocagi.jpg" rel="noopener">“Traverten ocagi”</a> (Ahzaryamed, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>).</p>
+<p class="guide-back"><a href="#top">↑ Başa dön</a></p>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Mostra</h4>
+        <p>Jeoloji, maden ve inşaat için çevrimdışı saha haritası.</p>
+      </div>
+      <div>
+        <h4>Bizi takip edin</h4>
+        <a class="insta" href="https://www.instagram.com/mostramap/" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1c.1-2.7 1.4-4 4.1-4.1 1.1-.1 1.4-.1 4.1-.1zM12 2c-2.7 0-3.1 0-4.2.1C4.2 2.2 2.2 4.2 2.1 7.8 2 8.9 2 9.3 2 12s0 3.1.1 4.2c.1 3.6 2.1 5.6 5.7 5.7 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c3.6-.1 5.6-2.1 5.7-5.7.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.1-3.6-2.1-5.6-5.7-5.7C15.1 2 14.7 2 12 2z"/></svg>
+          @mostramap
+        </a>
+      </div>
+      <div>
+        <h4>Bilgi</h4>
+        <ul>
+          <li><a href="https://tayf-api.cemalkor.com.tr/mostra/gizlilik" rel="noopener">Gizlilik politikası</a></li>
+          <li><a href="/kilavuz/">Kullanım kılavuzu</a></li>
+          <li><a href="/#istek">İstek ve şikâyetler</a></li>
+          <li><a href="/en/guide/" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">Geliştirici: Cemal Kör · © 2026 Mostra</p>
+  </div>
+</footer>
+</body>
+</html>

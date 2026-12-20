@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostra user guide: step by step, with screenshots</title>
+<meta name="description" content="A step-by-step guide to using Mostra in the field: drawing points, lines and areas, measuring strike and dip, recording routes, offline maps, coordinates, import and export, backup.">
+<meta name="theme-color" content="#00403a">
+<link rel="canonical" href="https://mostraapp.com/en/guide/">
+<link rel="alternate" hreflang="tr" href="https://mostraapp.com/kilavuz/">
+<link rel="alternate" hreflang="en" href="https://mostraapp.com/en/guide/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mostra">
+<meta property="og:title" content="Mostra user guide">
+<meta property="og:description" content="Points, lines, areas, strike/dip, routes, offline maps, KMZ/QGIS/DXF export: step by step, with screenshots.">
+<meta property="og:url" content="https://mostraapp.com/en/guide/">
+<meta property="og:image" content="https://mostraapp.com/img/og-en.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<a class="skip" href="#toc">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/img/logo-192.png" alt="" width="32" height="32">Mostra</a>
+    <nav aria-label="Sections">
+      <a class="opt" href="/en/#features">Features</a>
+      <a class="guide-link" href="/en/guide/" aria-current="page">User guide</a>
+      <a class="opt" href="/en/#feedback">Feedback</a>
+      <a class="lang" href="/kilavuz/" hreflang="tr" lang="tr" title="Türkçe">TR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="guide-hero">
+  <div class="wrap">
+    <h1>Mostra user guide</h1>
+    <p class="guide-lead">This guide shows step by step how to use Mostra in the field: drawing points, lines and areas on the map, measuring strike and dip with your phone, recording routes, working without internet and taking your data back to the office. No technical knowledge is needed; read it from start to finish or jump straight to the section you need from the contents below.</p>
+    <p class="guide-lead">Button names are written in <strong>bold</strong> and match the names in the app. The “Detailed user guide” buttons in the app bring you straight to the matching section.</p>
+    <p class="guide-note">The screenshots show the Turkish interface; the app opens in English, French, German or Spanish according to your phone's language. The steps in this guide use the English button names.</p>
+  </div>
+</div>
+
+<div class="wrap guide-body">
+<nav class="guide-toc" id="toc" aria-labelledby="toc-title">
+<h2 id="toc-title">Contents</h2>
+<ol>
+<li><a href="#getting-started">Getting started</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#folders">Folders</a></li>
+<li><a href="#drawing">Drawing points, lines and areas</a></li>
+<li><a href="#styling">Styling: colour, pattern, symbol, label</a></li>
+<li><a href="#items">Items: select, edit, delete</a></li>
+<li><a href="#strike-dip">Measuring strike and dip</a></li>
+<li><a href="#stereonet">Stereonet</a></li>
+<li><a href="#photos">Photos</a></li>
+<li><a href="#track">Route recording</a></li>
+<li><a href="#measuring">Measuring distance and area</a></li>
+<li><a href="#coordinates">Coordinates</a></li>
+<li><a href="#basemaps">Map types and basemap sources</a></li>
+<li><a href="#esri-key">Your own Esri key</a></li>
+<li><a href="#offline-maps">Offline maps</a></li>
+<li><a href="#import">Importing</a></li>
+<li><a href="#export">Exporting</a></li>
+<li><a href="#backup">Backup</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#feedback">Feedback, requests and help</a></li>
+<li><a href="#about-images">About the images</a></li>
+</ol>
+</nav>
+
+<section id="getting-started" class="guide-sec">
+<h2>Getting started</h2>
+<h3>First launch</h3>
+<p>The first time you open Mostra, a short in-app tour starts and points out the main buttons one by one. You can skip it. To see it again, open <strong>How to use</strong> in the side menu and tap <strong>Restart the guide</strong>.</p>
+<p>The app asks for location permission: it is needed to show your position on the map, to place points with GPS and to record routes. Your location stays on your phone. You do not need to create an account.</p>
+
+<h3>Parts of the main screen</h3>
+<ul>
+<li><strong>Top:</strong> the menu button on the left, then the name of the open project (tap it to open the project list), and the <strong>layers</strong> button on the right (map type). If there is no internet, or <strong>Offline only</strong> is on, an offline label appears next to the project name.</li>
+<li><strong>Right:</strong> the ruler button (<strong>Measure</strong>) and the <strong>My location</strong> button. If you rotate the map, a north arrow appears; tap it to turn the map north-up again.</li>
+<li><strong>Centre:</strong> the crosshair.</li>
+<li><strong>Bottom:</strong> the coordinate bar and, below it, the toolbar: <strong>Point</strong>, <strong>Line</strong>, <strong>Area</strong>, <strong>Strike/dip</strong>, <strong>Route</strong>, <strong>Folders</strong>.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/harita.webp" alt="Mostra main screen: travertine, Neogene and alluvium areas, faults, strike/dip symbols, samples, outcrop points and a route over satellite imagery; coordinate bar and toolbar at the bottom" width="432" height="960" loading="lazy"><figcaption>Main screen: menu, project name and layers button at the top; coordinate bar and tools at the bottom</figcaption></figure><figure><img src="/img/kilavuz/menu.webp" alt="Side menu: Projects, Folders, Labels, Stereonet; Import and Export under Data; Go to coordinate, Offline maps, Basemap sources and Offline only under Map" width="432" height="960" loading="lazy"><figcaption>Side menu</figcaption></figure></div>
+<aside class="guide-tip"><strong>Tip:</strong> If you forget what a button does, press and hold it; a short explanation appears.</aside>
+
+<h3>How the crosshair works</h3>
+<p>The crosshair in the middle of the screen shows where things will be added. Drag the map until the crosshair is where you want it, then press the add button (<strong>+</strong>). Tapping the map directly does the same thing. The coordinate of the point under the crosshair is shown in the coordinate bar at the bottom.</p>
+<p>When no drawing is in progress, pressing and holding on the map places a point right there.</p>
+
+<h3>The My location button</h3>
+<ol class="guide-steps">
+<li>Tap it: the map goes to your position and follows you.</li>
+<li>Tap again: the map turns to match the direction the phone is facing.</li>
+<li>A third tap turns the map north-up again.</li>
+</ol>
+
+<h3>The side menu</h3>
+<p>Tap the menu button at the top left.</p>
+<ul>
+<li><strong>Project:</strong> <strong>Projects</strong>, <strong>Folders</strong>, <strong>Labels</strong> (a switch that turns all names on the map on or off), <strong>Stereonet</strong>.</li>
+<li><strong>Data:</strong> <strong>Import</strong>, <strong>Export</strong>.</li>
+<li><strong>Map:</strong> <strong>Go to coordinate</strong>, <strong>Offline maps</strong>, <strong>Basemap sources</strong>, and the <strong>Offline only</strong> and <strong>Keep screen on</strong> switches.</li>
+<li>Further down: <strong>How to use</strong>, <strong>Feedback &amp; requests</strong>, <strong>Settings</strong>, <strong>About</strong>.</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="projects" class="guide-sec">
+<h2>Projects</h2>
+<p>You can open a separate project for each field job. Projects are stored only on your phone. A project contains folders, items, measurements and photos.</p>
+<h3>Creating a project</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Projects</strong> in the menu (or tap the project name at the top).</li>
+<li>Tap the <strong>New project</strong> button at the bottom right.</li>
+<li>Type a name and confirm. The new project opens.</li>
+</ol>
+<h3>Opening, renaming and deleting a project</h3>
+<ul>
+<li><strong>Open:</strong> tap a project in the list. Each row shows the number of items and the last change date.</li>
+<li><strong>Rename or delete:</strong> use the three-dot menu at the right of the row (<strong>Rename</strong>, <strong>Delete</strong>). The open project cannot be deleted; switch to another project first.</li>
+</ul>
+<aside class="guide-tip"><strong>Note:</strong> Deleting a project deletes everything in it (folders, items, measurements, photos) and cannot be undone. <a href="#backup">Make a backup</a> first.</aside>
+<h3>Copying or moving a folder to another project</h3>
+<ol class="guide-steps">
+<li>Open the <strong>Folders</strong> screen.</li>
+<li>In the folder's three-dot menu choose <strong>Copy to another project</strong> or <strong>Move to another project</strong>.</li>
+<li>Pick the target project from the list. Moving asks for confirmation. The folder arrives at the top level of the target project together with its items.</li>
+</ol>
+<p>If there is no other project, the app tells you so; create a new one on the <strong>Projects</strong> screen first.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/projeler.webp" alt="Projects list showing the Kocabaş travertine project and its item count" width="432" height="960" loading="lazy"><figcaption>Projects list</figcaption></figure></div>
+<p>See <a href="#folders">Folders</a> for the folder menu in detail.</p>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="folders" class="guide-sec">
+<h2>Folders</h2>
+<p>Everything you add (points, lines, areas, tracks, measurements) is kept in folders. Folders can be nested: for example <em>Lithology</em>, <em>Faults</em>, <em>Samples</em>. Items that are not in any folder appear in the <strong>Items without a folder</strong> row.</p>
+<h3>Opening the Folders screen</h3>
+<p>Tap <strong>Folders</strong> on the bottom toolbar, or <strong>Folders</strong> in the menu. If you tap an item in the list, the screen closes and the map goes to that item.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/klasorler.webp" alt="Folders screen: lithology, contacts, faults, measurements, samples, outcrops and quarry faces, routes" width="432" height="960" loading="lazy"><figcaption>Folders screen</figcaption></figure><figure><img src="/img/kilavuz/klasorler2.webp" alt="Folders screen with the Samples folder open and its samples listed" width="432" height="960" loading="lazy"><figcaption>Open a folder to see its items</figcaption></figure></div>
+<h3>Creating folders and subfolders</h3>
+<ol class="guide-steps">
+<li>On the Folders screen, tap the <strong>New folder</strong> icon at the top.</li>
+<li>Type the folder name.</li>
+<li>For a subfolder, choose <strong>Subfolder</strong> from the folder's three-dot menu.</li>
+</ol>
+<h3>Which folder do new items go to?</h3>
+<p>A new item goes to the folder of the item you saved last. At first it has no folder. On the item's edit screen choose a folder in the <strong>Folder</strong> row; the items you add afterwards go to that folder too.</p>
+<h3>The folder's three-dot menu</h3>
+<p>Each folder row has an <strong>eye</strong> icon (hides or shows the folder on the map; a hidden folder looks faded in the list) and a three-dot menu with:</p>
+<ul>
+<li><strong>Subfolder</strong>: adds a new folder inside it.</li>
+<li><strong>Folder settings</strong>: described below.</li>
+<li><strong>Move to folder</strong>: puts the folder inside another folder.</li>
+<li><strong>Copy to another project</strong> / <strong>Move to another project</strong>.</li>
+<li><strong>Export</strong>: exports only this folder (<a href="#export">Exporting</a>).</li>
+<li><strong>Select contents</strong>: selects every item in the folder.</li>
+<li><strong>Delete</strong>: deletes the folder, its subfolders and the items inside; it asks first.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/klasor-menu.webp" alt="A folder's three-dot menu: Subfolder, Folder settings, Move to folder, Copy to another project, Move to another project, Export, Select contents, Delete" width="432" height="960" loading="lazy"><figcaption>A folder's three-dot menu</figcaption></figure></div>
+<h3>Folder settings</h3>
+<p>Open <strong>Folder settings</strong> from the three-dot menu. Here you set:</p>
+<ul>
+<li><strong>Folder name</strong> and <strong>Colour</strong>.</li>
+<li><strong>Default style</strong>: it first asks for the kind (Point, Line or Area), then opens the <a href="#styling">style screen</a>. Items in the folder take this style. If some items were styled separately, the app asks: <strong>Apply to all</strong> or <strong>Keep their own style</strong>.</li>
+<li><strong>Show labels</strong>: whether names in this folder are written on the map.</li>
+<li><strong>Automatic name</strong>: names new items in sequence.</li>
+<li><strong>Attribute fields</strong>: extra information to fill in for every item in the folder.</li>
+</ul>
+<h3>The automatic name pattern</h3>
+<p>Type a counter placeholder in the pattern:</p>
+<ul>
+<li><code>{000}</code>: a zero-padded number (three digits). If you type <code>KCB-{000}</code>, names go KCB-001, KCB-002, KCB-003… <code>{00}</code> gives two digits, <code>{0000}</code> four.</li>
+<li><code>{n}</code>: a plain number (1, 2, 3…).</li>
+<li>If the pattern has no placeholder, the number is added to the end of the name.</li>
+</ul>
+<p>The settings screen shows the next name next to the pattern (for example <em>KCB-{000} → KCB-007</em>). The pattern also applies to subfolders.</p>
+<h3>Attribute fields</h3>
+<ol class="guide-steps">
+<li>In the folder settings tap <strong>Add field</strong>.</li>
+<li>Type a <strong>Field name</strong> (for example <em>Lithology</em>).</li>
+<li>Choose a <strong>Type</strong>: <strong>Text</strong>, <strong>Number</strong>, <strong>Choice list</strong>, <strong>Date</strong> or <strong>Yes / no</strong> (a check box). For a choice list, type the options separated by commas.</li>
+<li>Turn on <strong>Required</strong> if the field must be filled in.</li>
+</ol>
+<p>Fields apply to subfolders too. You fill them in under <strong>Attributes</strong> when editing an item, and they become columns when you export.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/klasor-ayar.webp" alt="Settings of the Samples folder: automatic name KCB-{000} with next name KCB-007; attribute fields Lithology (text), Purpose (choice) and Weight (kg) (number)" width="432" height="960" loading="lazy"><figcaption>Folder settings: automatic name and attribute fields</figcaption></figure></div>
+<h3>Search, filter and sort</h3>
+<ul>
+<li>The search box at the top searches names, notes and attributes.</li>
+<li>The chips under the search box filter by kind: <strong>Point</strong>, <strong>Line</strong>, <strong>Area</strong>, <strong>Track</strong>, <strong>Structural measurement</strong>. You can pick more than one.</li>
+<li>The sort icon: <strong>By name</strong>, <strong>By date</strong>, <strong>By distance from me</strong> (when location is on).</li>
+</ul>
+<h3>Moving and bulk actions</h3>
+<ul>
+<li><strong>Drag and drop:</strong> press and hold an item or a folder and drag it onto another folder. To take it out of its folder, drop it on the <strong>Drop here to take it out of its folder</strong> area that appears. After a move, <strong>Undo</strong> appears at the bottom.</li>
+<li><strong>Selecting:</strong> press and hold an item and let go without moving to select it; for a folder use <strong>Select contents</strong>. Once something is selected, buttons appear at the top: <strong>Move to folder</strong>, <strong>Style</strong> (one style for all), <strong>Export</strong>, <strong>Delete</strong>.</li>
+<li><strong>Hiding on the map:</strong> the eye icon on each item and folder row removes it from the map (it does not delete it).</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="drawing" class="guide-sec">
+<h2>Drawing points, lines and areas</h2>
+<p>Choose <strong>Point</strong>, <strong>Line</strong> or <strong>Area</strong> from the toolbar at the bottom. A card at the top shows the tool's name and what to do. While drawing you can still pan and zoom the map with two fingers.</p>
+<h3>Placing a point</h3>
+<ol class="guide-steps">
+<li>Tap the <strong>Point</strong> button at the bottom.</li>
+<li>Tap the spot on the map. Or drag the map to bring the crosshair there and press <strong>+</strong> (<strong>Add at crosshair</strong>).</li>
+<li>The point is saved immediately and the <strong>New item</strong> screen opens: enter a name, description, photos and attributes, then tap <strong>Save</strong>. Even if you close this screen, the point stays where it is.</li>
+</ol>
+<p>To place a point where you are standing, use <strong>Add from GPS</strong> (the button with the target icon). The <strong>GPS averaging</strong> window opens: it averages GPS readings weighted by their accuracy and shows how many readings it has and the average accuracy. Wait a few seconds, then tap <strong>Use this position</strong>. In the field this is a few metres better than a single reading.</p>
+<aside class="guide-tip"><strong>Tip:</strong> When no drawing is in progress, pressing and holding on the map also places a point right there.</aside>
+<h3>Drawing a line or an area</h3>
+<ol class="guide-steps">
+<li>Tap the <strong>Line</strong> or <strong>Area</strong> button.</li>
+<li>Add the vertices one after another: by tapping the map, with the crosshair (<strong>+</strong>), or with <strong>Add from GPS</strong>. With GPS, each tap makes your current position a vertex, so you can draw by walking.</li>
+<li>The card at the top shows live information: <em>To crosshair 517 m · total 2.05 km · 4 vertices</em>. For an area it also shows the perimeter and the area.</li>
+<li>When a line has at least 2 vertices (an area at least 3), tap <strong>Finish</strong>.</li>
+<li>The <strong>New item</strong> screen opens; enter the name and notes and tap <strong>Save</strong>.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/cizim.webp" alt="Line drawing mode: title, distance to the crosshair, total length, vertex count and a Finish button at the top; undo, redo, freehand, snap, add from GPS and + buttons at the bottom" width="432" height="960" loading="lazy"><figcaption>Drawing a line: live distance at the top, drawing tools at the bottom</figcaption></figure></div>
+<h3>Drawing tools in the bottom bar</h3>
+<ul>
+<li><strong>Undo</strong> and <strong>Redo</strong>: remove the last vertex or bring it back.</li>
+<li><strong>Freehand</strong>: when on, you draw by dragging a finger over the map; use two fingers to move the map.</li>
+<li><strong>Snap to vertices</strong> (on by default): if you tap close to a vertex of another item, the new vertex lands exactly on it, so neighbouring lines and areas join without gaps. Turn it off if you do not want that.</li>
+<li><strong>Add from GPS</strong> and <strong>+</strong> (<strong>Add at crosshair</strong>): on the right.</li>
+<li>The <strong>×</strong> on the top card discards the drawing; it asks first if you have drawn several vertices.</li>
+</ul>
+<h3>Editing a drawing later (Geometry)</h3>
+<ol class="guide-steps">
+<li>Tap the item on the map to select it.</li>
+<li>On the card tap <strong>Geometry</strong>.</li>
+<li>Drag the vertex handles to move vertices. Press and hold a vertex to delete it. Tap the small handle between two vertices to insert a new vertex there.</li>
+<li>If a line runs the wrong way, tap <strong>Reverse direction</strong> (the side of a geological ornament follows the drawing direction).</li>
+<li>Tap <strong>Finish</strong> (for a point, <strong>Save</strong>). To move a point, tap the new spot or bring the crosshair there and press <strong>+</strong>.</li>
+</ol>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="styling" class="guide-sec">
+<h2>Styling: colour, pattern, symbol, label</h2>
+<p>You can change how every item looks on the map. If you give a folder a <a href="#folders">default style</a>, the items inside take it.</p>
+<h3>Opening the style screen</h3>
+<ol class="guide-steps">
+<li>Select the item and tap <strong>Edit</strong> on the card.</li>
+<li>In the <strong>Style</strong> section tap <strong>Pattern, width, shape, label…</strong> (for a point, <strong>Shape, size, label…</strong>).</li>
+<li>Make your changes and tap <strong>Save</strong> at the top right.</li>
+</ol>
+<p>If the style comes from the folder, the screen says so; changing it here changes only this item. To go back, tap <strong>Use the folder's style</strong>. To change many items at once, select them on the <a href="#folders">Folders</a> screen and use <strong>Style</strong>.</p>
+<h3>Point style</h3>
+<ul>
+<li><strong>Colour</strong>: ready-made colours and <strong>Custom colour</strong> (a HEX code).</li>
+<li><strong>Shape</strong>: shapes and symbols in one list. You can make a symbol from your own picture: tap the gallery or camera button at the end of the list, choose the picture and give the symbol a name (<strong>Icon from image</strong>). To delete a symbol you added, press and hold it.</li>
+<li><strong>Size</strong>: with a slider.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/stil-nokta.webp" alt="Point style screen: colour, shape or symbol, size and label settings" width="432" height="960" loading="lazy"><figcaption>Point style: shape, symbol, size</figcaption></figure></div>
+<h3>Line and area style</h3>
+<ul>
+<li><strong>Colour</strong> and <strong>Width</strong>.</li>
+<li><strong>Line pattern</strong>: <strong>Solid</strong>, <strong>Dashed</strong>, <strong>Long dash</strong>, <strong>Dotted</strong>, <strong>Dash-dot</strong>, <strong>Custom</strong>. For a custom pattern you type dash and gap lengths in pixels, in turn (dash, gap, dash, gap…; for example <code>12, 6</code>).</li>
+<li><strong>Geological ornament</strong> (on lines): <strong>None</strong>, <strong>Thrust fault</strong>, <strong>Normal fault</strong>, <strong>Dextral fault</strong>, <strong>Sinistral fault</strong>, <strong>Anticline</strong>, <strong>Syncline</strong>, <strong>Overturned anticline</strong>, <strong>Overturned syncline</strong>, <strong>Monocline</strong>. When you pick an ornament, <strong>Ornament side</strong> (<strong>Left</strong> or <strong>Right</strong>) appears. The side follows the direction the line was drawn; if it is on the wrong side, switch it or use <strong>Reverse direction</strong> in geometry editing.</li>
+<li><strong>White casing</strong> (on lines): makes the line stand out on satellite imagery.</li>
+<li><strong>Arrow</strong> (on lines): <strong>None</strong>, <strong>At end</strong>, <strong>Both ends</strong>.</li>
+<li><strong>For areas:</strong> <strong>Fill colour</strong>, <strong>Fill opacity</strong> (transparency) and <strong>Hatch</strong>: <strong>None</strong>, <strong>Diagonal</strong>, <strong>Back diagonal</strong>, <strong>Cross</strong>, <strong>Horizontal</strong>, <strong>Vertical</strong>, <strong>Dots</strong>.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/stil-cizgi.webp" alt="Line style screen: colour, width, line pattern and geological ornament options" width="432" height="960" loading="lazy"><figcaption>Line style: width and pattern</figcaption></figure><figure><img src="/img/kilavuz/stil-cizgi2.webp" alt="Continuation of the line style screen: ornament side, white casing, arrows and label settings" width="432" height="960" loading="lazy"><figcaption>Further down: ornament side, white casing, arrows, label</figcaption></figure></div>
+<h3>Label</h3>
+<p>In the <strong>Label</strong> section at the bottom of the style screen:</p>
+<ul>
+<li><strong>Folder default</strong> / <strong>On</strong> / <strong>Off</strong>: should this item's name be written on the map? “Folder default” follows the folder's setting; if the folder has none, the general <strong>Labels</strong> switch in the menu applies.</li>
+<li><strong>Label shows</strong>: <strong>Name</strong> or <strong>Measurement (length / area)</strong> (points only have the name).</li>
+<li><strong>Label size</strong> and <strong>Label colour</strong>.</li>
+</ul>
+<aside class="guide-tip"><strong>Tip:</strong> For faults, first create a <em>Faults</em> folder and give its default style a red colour and the right geological ornament; every line you draw in that folder then looks the same. When you zoom out, markers get smaller and names are hidden; dip numbers stay visible.</aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="items" class="guide-sec">
+<h2>Items: select, edit, delete</h2>
+<p>Every point, line, area, track and measurement point on the map is an <strong>item</strong>.</p>
+<h3>The selection card</h3>
+<p>Tap an item on the map; the <strong>selection card</strong> opens at the bottom. The card shows the item's name, kind, line length or area and perimeter, any measurements (for example <em>Bedding 112/12</em>), its folder and its description. Tapping a point's coordinate copies it. Close the selection by tapping an empty spot on the map or the <strong>×</strong> at the top right of the card.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/secim.webp" alt="The selection card that opens when the sample KCB-002 is tapped: Edit, Geometry and icon buttons" width="432" height="960" loading="lazy"><figcaption>Card shown when a point is selected</figcaption></figure><figure><img src="/img/kilavuz/secim-cizgi.webp" alt="Selection card of the Kocabaş fault line, showing its length and description" width="432" height="960" loading="lazy"><figcaption>A selected line: length and description</figcaption></figure><figure><img src="/img/kilavuz/secim-olcum.webp" alt="Selection card of the measurement point Ö-02: Bedding 112/12" width="432" height="960" loading="lazy"><figcaption>A selected measurement point: the reading is shown on the card</figcaption></figure></div>
+<h3>Buttons on the card</h3>
+<ul>
+<li><strong>Edit</strong>: opens the edit screen.</li>
+<li><strong>Geometry</strong>: edits its shape and position (<a href="#drawing">Drawing</a>).</li>
+<li>Icon buttons (press and hold one to see its name):
+  <ul>
+  <li><strong>Add measurement</strong>: only on measurement points; adds a new strike/dip measurement to the same point.</li>
+  <li><strong>Navigate to</strong>: opens a <strong>Target</strong> card at the top with the distance to the item, the direction and an arrow that turns with the phone (GPS needed). To close it tap the <strong>×</strong> (<strong>Stop navigating</strong>).</li>
+  <li><strong>Show on map</strong>: zooms the map to the item.</li>
+  <li><strong>Delete</strong>: deletes the item. <strong>Undo</strong> appears at the bottom for a few seconds; if you deleted by mistake, tap it right away.</li>
+  </ul>
+</li>
+</ul>
+<h3>The edit screen</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Edit</strong> on the card.</li>
+<li>Type a <strong>Name</strong> and choose its folder in the <strong>Folder</strong> row.</li>
+<li>In the <strong>Style</strong> section change colour, shape and label (<a href="#styling">Styling</a>).</li>
+<li>Write your note in <strong>Description / notes</strong>.</li>
+<li>Add photos in the <strong>Photos</strong> section (<a href="#photos">Photos</a>).</li>
+<li>If the item has measurements, they are listed under <strong>Structural measurements</strong>.</li>
+<li>Fill in the folder's <strong>Attributes</strong> fields; fields marked <strong>Required</strong> cannot be left empty.</li>
+<li>Tap <strong>Save</strong> at the top right.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/oge.webp" alt="Edit screen of sample KCB-002: name, folder, style, description, photos and attribute fields" width="432" height="960" loading="lazy"><figcaption>Item edit screen</figcaption></figure></div>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="strike-dip" class="guide-sec">
+<h2>Measuring strike and dip</h2>
+<p>Mostra uses the phone's compass and tilt sensors to measure the strike and dip of surfaces such as bedding, joints and faults, and the trend and plunge of linear features. You can also type the values in by hand.</p>
+<h3>Where is the measurement saved?</h3>
+<ul>
+<li>If a <strong>measurement point</strong> is selected on the map, the new measurement is added to it.</li>
+<li>If none is selected, a new measurement point is created: where you stand if the GPS accuracy is better than 30 m, otherwise at the crosshair. Its name comes from the folder's automatic name pattern; without a pattern it goes <em>ST-001</em>, <em>ST-002</em>…</li>
+</ul>
+<h3>Measurement types (modes)</h3>
+<p>Under <strong>Measurement type</strong> on the screen there are three choices:</p>
+<ul>
+<li><strong>Strike</strong>: measures only the direction of the strike line (compass).</li>
+<li><strong>Dip direction / dip</strong>: measures the dip direction and dip of a plane.</li>
+<li><strong>Lineation</strong>: measures the trend and plunge of a linear feature.</li>
+</ul>
+<h3>Measuring a plane (bedding)</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Strike/dip</strong> on the bottom toolbar.</li>
+<li>Choose <strong>Dip direction / dip</strong> under <strong>Measurement type</strong>.</li>
+<li>Rest the <strong>back</strong> of the phone against the surface, screen facing up.</li>
+<li><strong>Tap the circle</strong> on the screen (<em>Tap the circle to measure</em>). The live reading starts.</li>
+<li><strong>Hold the phone still for 2 seconds.</strong> The value is captured automatically; the screen shows <em>Hold still (±…°)</em> and a progress indicator. If you prefer, tap the circle once more to freeze the value yourself.</li>
+<li>The captured value is shown (for example <em>304/15</em>). If you do not like it, tap <strong>Measure again</strong>.</li>
+<li>If you want, give a <strong>Confidence</strong> of 1–3 stars, write a <strong>Description / notes</strong> and add <strong>Photos</strong>.</li>
+<li>Tap <strong>Save</strong>.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-yakala.webp" alt="Strike/dip measuring screen with a captured reading of 304/15, the measurement type selector and the Measure again button" width="432" height="960" loading="lazy"><figcaption>A captured reading: 304/15</figcaption></figure></div>
+<h3>Measuring strike and lineation</h3>
+<ul>
+<li><strong>Strike:</strong> hold the long edge of the phone along the strike line, with the phone level. In this mode the compass starts as soon as the screen opens; tap the circle to take the value. If the phone is held upright the direction cannot be read; hold it level.</li>
+<li><strong>Lineation:</strong> hold the long edge of the phone along the linear feature, top edge pointing down-plunge. Tap the circle to start and capture the same way. The result is written as <strong>Trend</strong> and <strong>Plunge</strong>.</li>
+</ul>
+<h3>Measurement settings</h3>
+<p>Open the <strong>Measurement settings</strong> row at the bottom of the screen:</p>
+<ul>
+<li><strong>Auto capture</strong>: the phone takes the value by itself once it has been still for 2 seconds. If you turn it off, you freeze the value by tapping the circle.</li>
+<li><strong>Magnetic declination</strong>: a compass points to magnetic north, while maps use true north. Mostra works out the difference (the declination) for where you are from the <strong>WMM2025</strong> model and converts the values to true north. You can also tap the row and type your own value (<em>Manual declination, east +</em>); the <strong>Automatic</strong> button goes back to WMM2025. If you change the declination you have to measure again.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-ayar.webp" alt="Measurement settings expanded: Auto capture, Magnetic declination (WMM2025, automatic 5.6°) and Enter manually" width="432" height="960" loading="lazy"><figcaption>Measurement settings: auto capture and magnetic declination</figcaption></figure></div>
+<p>If the compass calibration is poor, the screen warns you: wave the phone in a figure 8 a few times.</p>
+<h3>Entering values by hand</h3>
+<ol class="guide-steps">
+<li>On the measurement screen tap <strong>Enter manually</strong> (or the keyboard icon at the top).</li>
+<li>For a plane fill in the fields you have among <strong>Strike (right-hand rule)</strong>, <strong>Dip</strong> and <strong>Dip direction</strong>. Either the strike or the dip direction is enough. If you enter a dip, also give the dip direction; the <strong>Quick picks for dip direction</strong> buttons (N, NE, E, SE…) make this easy.</li>
+<li>For a lineation enter <strong>Trend</strong> and <strong>Plunge</strong>.</li>
+<li>Angles must be 0–360, dip and plunge 0–90. Values are entered <strong>relative to true north</strong>.</li>
+<li>Tap <strong>OK</strong>, then <strong>Save</strong>.</li>
+</ol>
+<p><strong>Right-hand rule:</strong> when you look along the strike, the dip direction is on your right, so the dip direction is the strike plus 90°. For example, a strike of 112° has a dip direction of 202°; <em>112/12</em> and <em>202/12</em> describe the same bed.</p>
+<h3>How readings are written</h3>
+<p>Under <strong>Settings</strong> &gt; <strong>Notation</strong> you choose whether measurements are written as <strong>Strike/dip</strong> (112/12) or <strong>Dip direction/dip</strong> (202/12). Saved measurements do not change, only how they are written.</p>
+<h3>Correcting or deleting a measurement later</h3>
+<p>Select the measurement point and tap <strong>Edit</strong>. Under <strong>Structural measurements</strong>, tap a measurement to correct its values, confidence and note; the bin icon next to it deletes it. The measurement's photos are on this screen too.</p>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-oge.webp" alt="Screen of the measurement item Ö-02: attached photo and list of measurements" width="432" height="960" loading="lazy"><figcaption>A measurement item: photo and list of measurements</figcaption></figure></div>
+<h3>Measurement kinds and how they are saved</h3>
+<p>Mostra knows ten measurement kinds: <strong>Bedding</strong>, <strong>Overturned bedding</strong>, <strong>Foliation</strong>, <strong>Cleavage</strong>, <strong>Joint</strong>, <strong>Fault plane</strong>, <strong>Vein</strong>, <strong>Lineation</strong>, <strong>Fold axis</strong>, <strong>Other</strong>. When you measure with the phone, planes are currently saved as <strong>Bedding</strong> and linear measurements as <strong>Lineation</strong>. The kind filters in the stereonet and in exports work on these kinds.</p>
+<h3>Tips for good measurements</h3>
+<aside class="guide-tip"><ul>
+<li>Rest the phone on a flat surface. If the rock face is rough, do not press the phone straight against it; rest it on a flat board (for example a stiff map board) that you hold against the rock.</li>
+<li>Keep away from magnetic things: vehicles, rock hammers, metal objects and phone cases with magnets or magnetic covers upset the compass. Put the hammer down while you measure and step a few metres away from the car.</li>
+<li>Do not shake the phone during the measurement; wait for the <em>Steady</em> label.</li>
+<li>If a value looks odd, measure the same surface two or three times and compare; if you still doubt it, calibrate the compass.</li>
+<li>Before you start, check in the measurement settings that the magnetic declination looks right.</li>
+</ul></aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="stereonet" class="guide-sec">
+<h2>Stereonet</h2>
+<p>The stereonet shows all structural measurements of the open project in a single diagram, so you can see at a glance how they are distributed.</p>
+<h3>Opening and reading it</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Stereonet</strong> in the menu.</li>
+<li>The diagram is a <strong>Schmidt equal-area net</strong> (lower hemisphere). Planes are drawn as <strong>poles</strong> (dots) and linear measurements as <strong>triangles</strong>. The number of measurements shown is written at the top.</li>
+<li>If you turn on <strong>Great circles</strong>, the planes themselves are also drawn as arcs.</li>
+<li>Measurement kind chips (with counts, for example <em>Bedding (4)</em>) are shown below. Tap a chip to remove that kind from the diagram and tap again to bring it back.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/stereonet.webp" alt="Stereonet screen: Schmidt equal-area net, lower hemisphere, 8 measurements, Great circles on, filters for bedding, joint, fault plane and lineation" width="432" height="960" loading="lazy"><figcaption>Stereonet: poles, great circles and type filters</figcaption></figure></div>
+<aside class="guide-tip"><strong>Tip:</strong> To process the measurements in another program (for example Dips), use <strong>Structural measurements (CSV)</strong> in <a href="#export">Exporting</a>: each measurement is one row.</aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="photos" class="guide-sec">
+<h2>Photos</h2>
+<p>You can add photos to every item and every measurement point.</p>
+<h3>Adding a photo</h3>
+<ol class="guide-steps">
+<li>Select the item and tap <strong>Edit</strong> (the measurement screen has the same section).</li>
+<li>In the <strong>Photos</strong> section tap <strong>Camera</strong> or <strong>Gallery</strong>.</li>
+<li>With <strong>Camera</strong>, Mostra's own camera opens. The <strong>direction</strong> the camera is facing and its tilt are recorded at the moment you press the shutter; the direction is shown on the thumbnail. In the field it matters which way an outcrop photo was taken.</li>
+<li>With <strong>Gallery</strong> you can pick a photo already on the phone.</li>
+</ol>
+<p>Photos you add on the measurement screen are attached to the measurement point when the measurement is saved.</p>
+<h3>Viewing a photo full screen, deleting it</h3>
+<ul>
+<li>Tap a thumbnail: the photo opens full screen with the <strong>Direction</strong> and tilt at the top. You can zoom with two fingers.</li>
+<li>The bin icon at the top right deletes the photo; it asks first and the deletion cannot be undone.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/foto.webp" alt="A photo added to the bench face item B-1; the thumbnail shows the shooting direction" width="432" height="960" loading="lazy"><figcaption>A photo added to an item, with its direction</figcaption></figure></div>
+<aside class="guide-tip"><strong>Tip:</strong> To record the direction, take the photo with the <strong>Camera</strong> button. Photos are included in backups (<a href="#backup">Backup</a>).</aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="track" class="guide-sec">
+<h2>Route recording</h2>
+<p><strong>Route</strong> records the path you walk using GPS. It keeps going when the screen is off and the app is in the background. When you finish, the path is added to your folder as a line (a track). To mark a single place, use the <strong>Point</strong> tool.</p>
+<h3>Starting a recording</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Route</strong> on the bottom toolbar.</li>
+<li>The first time, the <strong>Route recording</strong> explanation appears; tap <strong>Start recording</strong>.</li>
+<li>If asked, grant the location permission and the notification permission. While recording, the notification area shows <em>Mostra is recording a track</em>.</li>
+<li>Start walking. The <strong>Recording track</strong> panel appears at the top with the distance covered, the time, the total ascent and descent (metres) and the GPS accuracy.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/rota-giris.webp" alt="The “Route recording” explanation window with the Start recording button" width="432" height="960" loading="lazy"><figcaption>The explanation shown the first time</figcaption></figure><figure><img src="/img/kilavuz/rota.webp" alt="Top panel while a route is being recorded: Recording track, 522 m, 00:22, ascent and descent, GPS accuracy, pause and Finish buttons" width="432" height="960" loading="lazy"><figcaption>The top panel while recording</figcaption></figure></div>
+<h3>Pausing and finishing</h3>
+<ul>
+<li><strong>Pause</strong>: stops recording during a break (<em>Recording paused</em>). <strong>Resume</strong> continues.</li>
+<li><strong>Finish</strong>: asks <em>Finish recording the track?</em>. If you confirm, the path is added to your folder as a line and the edit screen opens; you can change the name (default <em>Track 2026-…</em>) and colour. A very short track is not saved.</li>
+</ul>
+<h3>Battery tip</h3>
+<aside class="guide-tip"><strong>Note:</strong> Some phones (Xiaomi, Samsung and others) may stop a background app to save battery, and the recording can be cut short. Before long walks, exempt Mostra from battery restrictions: in the phone's Settings go to Apps &gt; Mostra &gt; Battery (names vary by phone) and remove the restriction.</aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="measuring" class="guide-sec">
+<h2>Measuring distance and area</h2>
+<p>The ruler tool measures the distance between points on the map and the area they enclose. You can save the result as an item if you wish.</p>
+<ol class="guide-steps">
+<li>Tap the <strong>ruler</strong> button (<strong>Measure</strong>) on the right.</li>
+<li>Tap the vertices one after another (or use the crosshair with <strong>+</strong>). The length of each segment is written on the map; the card at the top shows the distance to the crosshair and the bearing.</li>
+<li>If you also want the area, turn on the <strong>Area</strong> button at the bottom (it needs at least 3 vertices).</li>
+<li>Tap <strong>OK</strong>.</li>
+<li>The result window shows the <strong>Length</strong>; if you measured an area it also shows the <strong>Perimeter</strong> and the <strong>Area</strong> (in several units).</li>
+<li>If you are done, tap <strong>Close</strong>. To keep the result, tap <strong>Save as item</strong>: it is added to your folder as a line or an area.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/olcum-alan.webp" alt="Measuring tool: a five-vertex area with side lengths, total 4.61 km, area 1.37 km² and the OK button" width="432" height="960" loading="lazy"><figcaption>Measuring tool: side lengths, length and area</figcaption></figure></div>
+<p>All the drawing tools (<strong>Undo</strong>, <strong>Redo</strong>, <strong>Freehand</strong>, <strong>Snap to vertices</strong>) are available here too; see <a href="#drawing">Drawing</a> for details. Measurements come from the vertices you place on the map, not from GPS.</p>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="coordinates" class="guide-sec">
+<h2>Coordinates</h2>
+<h3>The coordinate bar</h3>
+<p>The coordinate bar at the bottom shows the coordinate of <strong>the point under the crosshair</strong>. On the left it shows the system name (for example <em>WGS84</em>), on the right the GPS accuracy (for example <em>±5 m</em>) and the map zoom (<em>z14.4</em>).</p>
+<ul>
+<li><strong>Tap:</strong> the coordinate is copied to the clipboard. With projected systems the system name is copied too (so it is clear whether it is ED50 or TUREF and which zone).</li>
+<li><strong>Press and hold</strong> (or tap the system name label): the coordinate format picker opens.</li>
+</ul>
+<h3>Choosing the coordinate format</h3>
+<ol class="guide-steps">
+<li>Press and hold the coordinate bar.</li>
+<li>Choose a format from the list: <strong>Decimal degrees (WGS84)</strong>, <strong>Degrees-minutes-seconds</strong>, <strong>UTM (WGS84)</strong>, <strong>ED50 UTM</strong>, <strong>WGS84 / Pseudo-Mercator (metres)</strong>. Tap <strong>More</strong> to also get <strong>Degrees-decimal minutes</strong>, <strong>TUREF / ITRF96 TM 3°</strong> and <strong>ED50 TM 3°</strong>. Each row shows the current position in that format.</li>
+<li>For UTM and TM formats the <strong>zone</strong> is chosen automatically from your position (<strong>Automatic</strong>). If you work at the border of two zones, fix one zone (for example <em>Zone 36</em> or <em>TM30</em>) so that all points are read in the same zone, and tap <strong>OK</strong>.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/koordinat.webp" alt="Coordinate format picker: ED50 UTM, Decimal degrees (WGS84), WGS84 / Pseudo-Mercator, UTM (WGS84), Degrees-minutes-seconds and More" width="432" height="960" loading="lazy"><figcaption>Choosing the coordinate format</figcaption></figure></div>
+<p>Projected coordinates are written as <strong>Easting</strong> and <strong>Northing</strong>. The format you choose is also used on the selection card. You can also set the default format in <strong>Settings</strong>.</p>
+<h3>Go to coordinate</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Go to coordinate</strong> in the menu.</li>
+<li>Choose the <strong>Coordinate system</strong>. The list starts with systems that suit where the map is.</li>
+<li>For WGS84 type in <strong>Latitude, longitude</strong>: <em>39.92077, 32.85411</em> or <em>39°55'14.8"N 32°51'14.8"E</em>. For a projected system fill in <strong>Easting, m</strong> and <strong>Northing, m</strong>.</li>
+<li>Tap <strong>Go</strong>. The map moves to that coordinate. If the value cannot be read, or is far outside the selected zone, the app warns you; check the zone and the order of easting and northing.</li>
+</ol>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="basemaps" class="guide-sec">
+<h2>Map types and basemap sources</h2>
+<p>A <strong>basemap</strong> is the background map you draw on: satellite imagery, a road map, a topographic map…</p>
+<h3>Changing the map type</h3>
+<ol class="guide-steps">
+<li>Tap the <strong>layers</strong> button at the top right. The <strong>Map type</strong> page opens.</li>
+<li>Tap a row. The rows are grouped:
+  <ul>
+  <li><strong>Satellite</strong>: <em>Esri World Imagery</em> and <em>Esri World Imagery + roads and labels</em> (hybrid: roads, boundaries and place names over the imagery).</li>
+  <li><strong>Road</strong>: OpenFreeMap (Liberty, Bright, Positron), OpenStreetMap, Esri Streets, Esri Light Gray.</li>
+  <li><strong>Topographic</strong>: Esri Outdoor, OpenTopoMap (contour lines).</li>
+  <li><strong>Other</strong>: sources you added yourself.</li>
+  <li><strong>Overlays</strong>: transparent layers placed over the basemap (for example the Esri World Hillshade or a geological map you added). You can switch them on and off and set their transparency with the <strong>Opacity</strong> slider.</li>
+  </ul>
+</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/altlik.webp" alt="Map type page: Esri World Imagery and Esri World Imagery + roads and labels under Satellite; unavailable maps are greyed out with their reason" width="432" height="960" loading="lazy"><figcaption>The Map type page</figcaption></figure><figure><img src="/img/kilavuz/topo.webp" alt="The same area on the OpenTopoMap topographic basemap, with contour lines" width="432" height="960" loading="lazy"><figcaption>Topographic basemap (OpenTopoMap): contour lines</figcaption></figure></div>
+<p>Some maps look faded and say <strong>Currently unavailable</strong>; the reason is written underneath (for example Google's terms do not allow direct use in the app, or the map covers only France or Spain). Mostra enables only sources whose terms of use allow it.</p>
+<h3>Basemap sources</h3>
+<p>Open <strong>Basemap sources</strong> from the menu, or <strong>Manage sources</strong> on the Map type page.</p>
+<ul>
+<li><strong>Built in</strong>: each row carries one of two labels: <strong>Can be downloaded for offline use</strong> (you can download the area in advance) or <strong>Browse cache only</strong> (only the places you browse are saved to the phone). Esri rows have a <strong>key</strong> icon (<a href="#esri-key">Your own Esri key</a>).</li>
+<li><strong>Added by me</strong>: the sources you added; delete one with the bin icon at the right of its row (its cache is deleted too).</li>
+<li><strong>Clear browse cache</strong>: deletes the maps collected while browsing; areas you downloaded are kept.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/kaynaklar.webp" alt="Basemap sources list: built-in sources, each marked Can be downloaded for offline use or Browse cache only, and the Add source button" width="432" height="960" loading="lazy"><figcaption>The basemap sources list</figcaption></figure></div>
+<h3>Adding your own source</h3>
+<p>You can add the map server of your organisation or of a provider (XYZ, TMS or WMS).</p>
+<ol class="guide-steps">
+<li>On the sources page tap <strong>Add source</strong>.</li>
+<li>Read the warning at the top: following the source's terms of use is your responsibility; some providers (for example Google, Esri) do not allow bulk downloading and storing of tiles.</li>
+<li>Type a <strong>Name</strong>, choose the <strong>Type</strong> (<strong>Satellite / orthophoto</strong>, <strong>Road map</strong>, <strong>Topographic</strong>, <strong>Overlay (geological map etc.)</strong>, <strong>Other</strong>) and the <strong>Format</strong> (<strong>XYZ / TMS</strong> or <strong>WMS</strong>).</li>
+<li>For XYZ / TMS type the <strong>URL template</strong>. Placeholders you can use in the address: <code>{z} {x} {y}</code>, <code>{-y}</code>, <code>{s}</code>, <code>{q}</code>, <code>{bbox}</code>, <code>{key}</code>. The address must start with <em>http</em>. For WMS type the <strong>WMS address</strong>, <strong>Layer names (comma separated)</strong> and <strong>Image format</strong>.</li>
+<li>If needed fill in <strong>Subdomains</strong> (for <code>{s}</code>), <strong>Key</strong> (for <code>{key}</code>), <strong>Maximum zoom</strong>, <strong>TMS row order (y flipped)</strong> and <strong>Attribution</strong>.</li>
+<li>Tap <strong>Test</strong>: the app tries to fetch a tile and says <em>Tile received</em> or <em>Could not get a tile</em>. If it does not work, check the address.</li>
+<li>Save. The source appears on the <strong>Map type</strong> page under <strong>Other</strong> (or the type you chose).</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/kaynak-ekle.webp" alt="Add source form: terms-of-use warning, name, type, format, URL template, subdomains, key, maximum zoom, TMS row order, attribution and the Test button" width="432" height="960" loading="lazy"><figcaption>The Add source form</figcaption></figure></div>
+<p>To add <strong>MBTiles</strong> and <strong>GeoTIFF</strong> files as sources, see <a href="#offline-maps">Offline maps</a>.</p>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="esri-key" class="guide-sec">
+<h2>Your own Esri key</h2>
+<p>Esri maps (imagery, streets, outdoor, hillshade) run on the app's own key; you do not have to do anything. If you like, you can open a free Esri account and enter your own key; map usage is then counted on your account. Esri's free tier includes 2 million map tiles a month, far more than one person needs in the field. Your key is stored only on this phone.</p>
+<aside class="guide-tip"><strong>Tip:</strong> These steps are easier on a computer. Send the key to yourself by e-mail or message and copy it on the phone. The steps follow Esri's Turkish interface as of November 2026; Esri's pages may have changed since.</aside>
+<h3>Opening the key window</h3>
+<ol class="guide-steps">
+<li>Open <strong>Basemap sources</strong> from the menu.</li>
+<li>In the <strong>Built in</strong> list tap the <strong>key</strong> icon (<strong>Key</strong>) on an Esri row. The <strong>Esri key</strong> window opens; the row says which key is in use: <em>App's key</em> or <em>Your own key</em>.</li>
+<li>In the window tap <strong>How do I get a key?</strong>. Mostra opens a guide that shows the steps below one by one.</li>
+</ol>
+<h3>Getting the key</h3>
+<ol class="guide-steps">
+<li><strong>Create a free Esri account.</strong> The <strong>Open sign-up page</strong> button in the guide opens Esri's sign-up page (<code>location.arcgis.com</code>). Enter your first name, last name and e-mail and press <strong>Continue</strong>. Tap the link in the e-mail you receive to activate the account and set a password.</li>
+<li><strong>Sign in.</strong> Sign in with your account. You can pass the page that asks about you with <strong>Skip for now</strong>.</li>
+<li><strong>Start creating a key.</strong> On the <em>Dashboard</em> press <strong>Create developer credentials</strong>. In the window that opens choose <strong>API key credentials</strong> and press <strong>Next</strong>.</li>
+<li><strong>Choose the application type.</strong> Keep <strong>Public app</strong> selected, <strong>Next</strong>. On the next step keep <strong>No item access</strong> selected, <strong>Next</strong> again.</li>
+<li><strong>Allow basemaps.</strong> In the <em>Privileges</em> list, under <strong>Location services</strong>, switch on <strong>Basemaps</strong>; it shows 2/2. You do not need to switch on anything else. <strong>Next</strong>.</li>
+<li><strong>Set the date and name.</strong> Set the expiration date to the latest possible date (one year ahead) and note it down: on that day you will need a new key. Enter <em>Mostra</em> as the title, <strong>Next</strong>, then create it.</li>
+<li><strong>Copy the key.</strong> With <strong>Generate the API key now</strong> selected, press <strong>Next</strong>. Copy the long key with the copy button next to it. <strong>Careful:</strong> the key is shown only once; do not close the window before copying.</li>
+<li><strong>Paste it into Mostra.</strong> Press the <strong>Paste the key</strong> button at the end of the guide (or open the <strong>Esri key</strong> window), paste with <strong>Paste from clipboard</strong> and press <strong>Save</strong>.</li>
+</ol>
+<p>To go back to the app's key, clear the box in the <strong>Esri key</strong> window and tap <strong>Save</strong>.</p>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="offline-maps" class="guide-sec">
+<h2>Offline maps</h2>
+<p>There may be no internet in the field. Download the map of the area you will work in beforehand; Mostra shows downloaded maps without internet. Your drawings, measurements and photos are already on your phone, so they work offline too.</p>
+<h3>Downloading an area</h3>
+<ol class="guide-steps">
+<li>Open <strong>Offline maps</strong> from the menu.</li>
+<li>Tap <strong>Download area</strong> at the bottom right.</li>
+<li>On the <strong>Area to download</strong> screen, pan and zoom so the area you want fits inside the frame.</li>
+<li>Type an <strong>Area name</strong>.</li>
+<li>Choose the <strong>Zoom range</strong> (for example 12–17). The higher the maximum zoom, the more detailed the map, but the bigger the download.</li>
+<li>Tick the source you want to download. An estimate such as <em>… tiles · about … MB</em> appears. If you see <em>The area is too large</em>, shrink the area or the zoom range. The ready-made OpenFreeMap maps have an upper limit per download (at most 3000 tiles); if you exceed it, split the area into several.</li>
+<li>Tap <strong>Download</strong>.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/cevrimdisi.webp" alt="Offline maps screen: downloaded areas, loading map files (MBTiles, GeoTIFF), storage and the Download area button" width="432" height="960" loading="lazy"><figcaption>The Offline maps screen</figcaption></figure><figure><img src="/img/kilavuz/indir.webp" alt="Area to download: frame, area name, zoom range 12–17, source choice, tile estimate and the Download button" width="432" height="960" loading="lazy"><figcaption>Area to download: frame, zoom range, estimate</figcaption></figure></div>
+<p>Sources that cannot be downloaded under their terms of use are listed separately on the screen: they are only cached as you browse. This is the case for satellite imagery (Esri World Imagery), OpenTopoMap and OpenStreetMap too. So to see imagery without internet, browse the area while you are online before going out (the cache limit is in <a href="#settings">Settings</a>), or load your own MBTiles/GeoTIFF file.</p>
+<h3>Managing downloads</h3>
+<p>Downloaded areas are listed under <strong>Downloaded areas</strong>. The status reads: <em>Queued</em>, <em>Downloading …%</em>, <em>Paused</em>, <em>Done</em>, <em>Some tiles are missing</em>, <em>Failed</em>.</p>
+<ul>
+<li><strong>Pause</strong> / <strong>Resume</strong>: stops or continues the download.</li>
+<li><strong>Show on map</strong>: takes the map to that area.</li>
+<li>The bin icon: deletes the area and only the tiles that belong to it.</li>
+</ul>
+<h3>Loading MBTiles and GeoTIFF files</h3>
+<p>If you have an orthophoto, a geological map or a drone mosaic, you can load it onto the phone.</p>
+<ol class="guide-steps">
+<li>On the <strong>Offline maps</strong> screen go to <strong>Map files (MBTiles, GeoTIFF)</strong>.</li>
+<li>Tap <strong>Load map file</strong> and choose the file (<code>.tif</code>, <code>.tiff</code> or <code>.mbtiles</code>).</li>
+<li>At <strong>Use this file as</strong> choose the type (for example satellite / orthophoto or overlay).</li>
+<li>The file is prepared. A GeoTIFF is cut into tiles on the phone, which can take a few minutes for large files. When done, the map goes to the area the file covers and the file appears in <strong>Basemap sources</strong>.</li>
+</ol>
+<p>A GeoTIFF must carry location information and be in a system the app can read, such as WGS84, UTM or TUREF TM; if not, the app tells you. For very large GeoTIFFs, make an MBTiles file in QGIS with <em>Generate XYZ tiles (MBTiles)</em> and load that.</p>
+<h3>Storage</h3>
+<p>The <strong>Storage</strong> section at the bottom of the screen shows how much space <strong>Downloaded areas</strong> and the <strong>Browse cache</strong> take. Tap the browse cache to clear it; downloaded areas are kept.</p>
+<h3>Offline only and Keep screen on</h3>
+<ul>
+<li><strong>Offline only</strong> (in the menu or in Settings): when on, Mostra never uses the internet and shows only tiles stored on the device. An offline label appears at the top of the map.</li>
+<li><strong>Keep screen on</strong> (in the menu or in Settings): the screen does not switch off by itself. Useful while measuring and drawing, but it uses more battery.</li>
+</ul>
+<aside class="guide-tip"><strong>Tip:</strong> Download before you go out, at home or wherever there is internet. After downloading, open the map offline and try it out.</aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="import" class="guide-sec">
+<h2>Importing</h2>
+<p>You can bring points, boundaries and maps prepared at the office to the field.</p>
+<h3>Formats that can be opened</h3>
+<ul>
+<li><strong>As items:</strong> KML, KMZ, GPX, GeoJSON, CSV/TXT, NCN (Netcad point list), DXF, Shapefile (zip).</li>
+<li><strong>As maps:</strong> MBTiles, GeoTIFF (not items; they are added as a basemap or overlay; see <a href="#offline-maps">Offline maps</a>).</li>
+</ul>
+<h3>Importing a file</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Import</strong> in the menu and choose the file.</li>
+<li>If the file does not state its coordinate system (as with DXF and point lists), it asks for the <strong>coordinate system</strong>. Choose the system the file was prepared in; if you are not sure, ask whoever prepared it. GPS and international data are mostly WGS84 / UTM; in Turkey current maps and cadastre use TUREF / TM (3°), old map sheets use ED50.</li>
+<li>A summary appears: <em>… items, … folders</em>. If some records cannot be read, a warning says so; they are skipped.</li>
+<li>Tap <strong>Import</strong>. Everything in the file is added to the open project as <strong>a new folder named after the file</strong>, and the map goes to where the file lies.</li>
+</ol>
+<h3>Things to watch for</h3>
+<ul>
+<li>Pick a <strong>Shapefile</strong> as one zip together with its <code>.shp</code>, <code>.dbf</code> and <code>.prj</code> files.</li>
+<li>NetCAD <strong>.NCZ</strong> and AutoCAD <strong>.DWG</strong> files cannot be opened. Save the file from NetCAD as NCN (point list) or DXF, or from AutoCAD as DXF, and load that.</li>
+<li>If a file cannot be opened, the app says why (a damaged file, a file type the app does not recognise, and so on).</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="export" class="guide-sec">
+<h2>Exporting</h2>
+<p>You turn the data you collected in the field into files so you can open it at the office in QGIS, AutoCAD, Netcad, Google Earth or Excel.</p>
+<h3>Choosing what to export</h3>
+<ul>
+<li><strong>The whole project:</strong> <strong>Export</strong> in the menu.</li>
+<li><strong>A single folder:</strong> <strong>Export</strong> in the folder's three-dot menu.</li>
+<li><strong>Items you picked:</strong> select items on the Folders screen and tap the <strong>Export</strong> icon at the top.</li>
+</ul>
+<h3>Steps</h3>
+<ol class="guide-steps">
+<li>Open the Export page.</li>
+<li>If needed, tap the <strong>Coordinate system</strong> row at the top and change the system (for example <em>TUREF / TM30</em>). DXF, Shapefile, Excel, CSV and point lists are written in this system.</li>
+<li>Tap the format you want.</li>
+<li>When it says <em>File ready</em>, choose <strong>Share</strong> (e-mail, messages, another app) or <strong>Save to device</strong>.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/disa-aktar.webp" alt="Export page: coordinate system TUREF/TM30; KMZ, QGIS package, Shapefile, KML, GPX, GeoJSON under Maps and GIS; DXF and Netcad under CAD and surveying" width="432" height="960" loading="lazy"><figcaption>The Export page</figcaption></figure></div>
+<h3>Formats</h3>
+<p><strong>Maps and GIS</strong></p>
+<ul>
+<li><strong>KMZ</strong>: Google Earth and QGIS; with folders, colours, icons and labels.</li>
+<li><strong>QGIS package (GeoPackage)</strong>: opens in QGIS with dash patterns, geological ornaments, icons and labels styled.</li>
+<li><strong>Shapefile</strong>: the format ArcGIS, QGIS and agencies ask for; point, line and polygon layers with attributes (zip).</li>
+<li><strong>KML</strong>: a single file; icons as Google pins.</li>
+<li><strong>GPX</strong>: GPS devices and navigation apps.</li>
+<li><strong>GeoJSON</strong>: web maps and software.</li>
+</ul>
+<p><strong>CAD and surveying</strong></p>
+<ul>
+<li><strong>DXF</strong>: AutoCAD, Netcad and mining software; folders become layers, names become text.</li>
+<li><strong>Netcad point list (TXT)</strong>: name, Y (east), X (north), Z; line and polygon corners too (for stake-out).</li>
+<li><strong>PNEZD point list (CSV)</strong>: for Civil 3D, total stations and GNSS receivers (Number, Northing, Easting, Elevation, Description).</li>
+</ul>
+<p><strong>Tables</strong></p>
+<ul>
+<li><strong>Excel (XLSX)</strong>: a table for reports; coordinates, length, area and attributes, with structural measurements on a separate sheet.</li>
+<li><strong>CSV</strong>: a plain table; coordinates (also in the selected system), attributes, WKT.</li>
+<li><strong>Structural measurements (CSV)</strong>: for Dips, Stereonet and similar programs; one row per measurement: strike (right-hand rule), dip, dip direction, trend and plunge.</li>
+</ul>
+<p>If there is nothing suitable for a format in the scope you chose (for example no structural measurements), the app says <em>Nothing to export in this format</em>.</p>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="backup" class="guide-sec">
+<h2>Backup</h2>
+<p>If the phone is lost, broken or replaced, you can get your data back from a backup. Because your data lives only on your phone, regular backups matter.</p>
+<h3>Creating a backup</h3>
+<ol class="guide-steps">
+<li>Open <strong>Settings</strong> from the menu.</li>
+<li>In the <strong>Backup</strong> section near the bottom, tap <strong>Create backup</strong>. Projects, folders, items, measurements, photos and icons are gathered in a single zip file.</li>
+<li>If you also want to include the map files (MBTiles) you downloaded or loaded, tap the layers icon at the right of the <strong>Create backup</strong> row (<strong>Include MBTiles files</strong>). The file can get very large.</li>
+<li>When it says <em>Backup ready</em>, choose <strong>Share</strong> or <strong>Save to device</strong>.</li>
+</ol>
+<div class="guide-figs"><figure><img src="/img/kilavuz/yedek.webp" alt="Lower part of Settings: Create backup, Restore from backup and About" width="432" height="960" loading="lazy"><figcaption>Bottom of Settings: back up, restore, about</figcaption></figure></div>
+<h3>Restoring from a backup</h3>
+<ol class="guide-steps">
+<li>Tap <strong>Settings</strong> &gt; <strong>Restore from backup</strong>.</li>
+<li>Choose the backup zip file. If it is not a Mostra backup, the app says so.</li>
+<li>The date of the backup is shown and the app asks for confirmation. Restoring <strong>replaces the projects on this device</strong>.</li>
+<li>When it is done the app closes; open it again.</li>
+</ol>
+<aside class="guide-tip"><strong>Advice:</strong> Do not keep the backup only on the phone. Copy it to your computer, your e-mail or your own storage service so that it is not lost together with the phone. Make backing up a habit at the end of every field day and before you go out.</aside>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="settings" class="guide-sec">
+<h2>Settings</h2>
+<p>Open <strong>Settings</strong> from the menu.</p>
+<ul>
+<li><strong>Language</strong>: <em>Phone language (automatic)</em> or Türkçe, English, Français, Deutsch, Español. If you do not choose, the app opens in your phone's language; if the phone's language is not one of the app's languages, English is used.</li>
+<li><strong>Map</strong> section:
+  <ul>
+  <li><strong>Coordinate format</strong>: the default format of the coordinate bar (<a href="#coordinates">Coordinates</a>).</li>
+  <li><strong>Browse cache limit</strong>: the most space the maps seen while browsing may take on the phone (a slider from 256 MB to 8 GB). The higher the limit, the more space they take; if your phone is short of space keep it low (1 GB is enough for most people). Downloaded areas do not count towards this limit and are not deleted.</li>
+  <li>The <strong>Offline only</strong> and <strong>Keep screen on</strong> switches (<a href="#offline-maps">Offline maps</a>).</li>
+  </ul>
+</li>
+<li><strong>Strike / dip</strong> section:
+  <ul>
+  <li><strong>Notation</strong>: <em>Strike/dip</em> or <em>Dip direction/dip</em> (<a href="#strike-dip">Measuring strike and dip</a>).</li>
+  <li><strong>Magnetic declination</strong>: <em>Automatic</em> (WMM2025) or your own value.</li>
+  </ul>
+</li>
+<li><strong>Backup</strong>: <strong>Create backup</strong>, <strong>Restore from backup</strong> (<a href="#backup">Backup</a>).</li>
+<li><strong>About</strong>: the version, <strong>Map data and attributions</strong> and <strong>Open-source licences</strong>.</li>
+</ul>
+<div class="guide-figs"><figure><img src="/img/kilavuz/ayarlar.webp" alt="Settings screen: Language, Coordinate format, Browse cache limit, Offline only, Keep screen on, Notation and Magnetic declination" width="432" height="960" loading="lazy"><figcaption>Settings</figcaption></figure></div>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="feedback" class="guide-sec">
+<h2>Feedback, requests and help</h2>
+<h3>Writing to us</h3>
+<p>Did you find a bug, or is something missing in the field? Write to us; we read every message.</p>
+<ul>
+<li><strong>From the app:</strong> tap <strong>Feedback &amp; requests</strong> in the menu. The form on our website opens in the phone's browser.</li>
+<li><strong>From the site:</strong> fill in <a href="/en/#feedback">the <strong>Requests and complaints</strong> form on the home page</a>.</li>
+</ul>
+<h3>Help inside the app</h3>
+<ul>
+<li><strong>How to use</strong> (in the menu): short pages explaining the main buttons. The <strong>Restart the guide</strong> button at the top restarts the step-by-step tour you saw on first launch. These help screens have a <strong>Detailed user guide</strong> button that opens the matching section of this guide.</li>
+<li><strong>Button hints:</strong> press and hold a button and a short explanation appears.</li>
+<li><strong>What's new:</strong> when the app is updated, the <em>Mostra has been updated</em> screen opens once and briefly describes what changed in the new version.</li>
+</ul>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="about-images" class="guide-sec">
+<h2>About the images</h2>
+<p>The screenshots were taken at a real place (the Denizli Kocabaş travertine quarries, Türkiye) with a fictional demo project; the items, measurements and names in it are examples.</p>
+<p>Satellite imagery: Esri World Imagery (“Powered by Esri”).</p>
+<p>Topographic basemap: OpenTopoMap (map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, SRTM; map style © <a href="https://opentopomap.org/" rel="noopener">OpenTopoMap</a>, CC-BY-SA).</p>
+<p>The photos attached to items come from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:One_of_the_travertine_quarries_in_Denizli,_Turkey.jpg" rel="noopener">“One of the travertine quarries in Denizli, Turkey”</a> (Caner Komurcuoglu, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>) and <a href="https://commons.wikimedia.org/wiki/File:Traverten_ocagi.jpg" rel="noopener">“Traverten ocagi”</a> (Ahzaryamed, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>).</p>
+<p class="guide-back"><a href="#top">↑ Back to top</a></p>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Mostra</h4>
+        <p>Offline field map for geology, mining and construction.</p>
+      </div>
+      <div>
+        <h4>Follow us</h4>
+        <a class="insta" href="https://www.instagram.com/mostramap/" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1c.1-2.7 1.4-4 4.1-4.1 1.1-.1 1.4-.1 4.1-.1zM12 2c-2.7 0-3.1 0-4.2.1C4.2 2.2 2.2 4.2 2.1 7.8 2 8.9 2 9.3 2 12s0 3.1.1 4.2c.1 3.6 2.1 5.6 5.7 5.7 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c3.6-.1 5.6-2.1 5.7-5.7.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.1-3.6-2.1-5.6-5.7-5.7C15.1 2 14.7 2 12 2z"/></svg>
+          @mostramap
+        </a>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <ul>
+          <li><a href="https://tayf-api.cemalkor.com.tr/mostra/gizlilik" rel="noopener">Privacy policy</a></li>
+          <li><a href="/en/guide/">User guide</a></li>
+          <li><a href="/en/#feedback">Requests and complaints</a></li>
+          <li><a href="/kilavuz/" hreflang="tr" lang="tr">Türkçe</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">Developer: Cemal Kör · © 2026 Mostra</p>
+  </div>
+</footer>
+</body>
+</html>

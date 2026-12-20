@@ -150,3 +150,80 @@ footer .copy { margin-top: 24px; color: #8fb5af; font-size: .88rem; }
 .notfound { min-height: 70vh; display: grid; place-items: center; text-align: center; padding: 40px 20px; }
 .notfound img { width: 96px; margin: 0 auto 16px; border-radius: 22px; }
 .notfound h1 { color: var(--green); margin: 0 0 8px; }
+
+/* Kullanım kılavuzu (kilavuz/, en/guide/). Yeni sınıflar .guide- önekli. */
+.guide-hero {
+  background: linear-gradient(160deg, #00675d 0%, #00403a 70%);
+  color: #fff; padding: 40px 0 44px;
+}
+.guide-hero h1 { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; margin: 0 0 14px; letter-spacing: -.02em; }
+.guide-lead { max-width: 64ch; margin: 0 0 10px; color: #e3f1ee; font-size: 1.05rem; }
+.guide-note {
+  max-width: 64ch; margin: 14px 0 0; padding: 12px 16px; border-radius: 12px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); color: #fff;
+}
+.guide-body { padding-bottom: 40px; }
+#top { scroll-margin-top: 56px; }
+
+.guide-toc {
+  background: var(--card); border-radius: var(--radius); margin: 28px 0 8px; padding: 18px 20px 14px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 6px 20px rgba(0,64,58,.06);
+}
+.guide-toc h2 { font-size: 1.25rem; margin: 0 0 10px; color: var(--green); }
+.guide-toc ol { margin: 0; padding-left: 1.6rem; columns: 1; column-gap: 32px; }
+@media (min-width: 700px) { .guide-toc ol { columns: 2; } }
+@media (min-width: 980px) { .guide-toc ol { columns: 3; } }
+.guide-toc li { margin: 0 0 6px; break-inside: avoid; }
+.guide-toc a, .guide-sec a { color: #00695c; }
+
+.guide-sec { padding: 36px 0 8px; border-top: 1px solid #d3e4e0; margin-top: 28px; }
+.guide-toc + .guide-sec { border-top: 0; margin-top: 0; }
+.guide-sec h2 { font-size: clamp(1.5rem, 4.5vw, 1.9rem); }
+.guide-sec h3 { font-size: 1.15rem; color: var(--green); margin: 26px 0 8px; }
+.guide-sec > p, .guide-sec > ul, .guide-sec > ol { max-width: 72ch; }
+.guide-sec ul, .guide-sec ol { padding-left: 1.4rem; }
+.guide-sec li { margin: 0 0 6px; }
+.guide-sec li > ul { margin-top: 6px; }
+.guide-sec code { background: var(--green-soft); border-radius: 6px; padding: 1px 6px; font-size: .92em; overflow-wrap: anywhere; }
+
+.guide-steps { list-style: none; padding-left: 0 !important; counter-reset: guide-step; }
+.guide-steps > li { counter-increment: guide-step; position: relative; padding-left: 44px; margin: 0 0 12px; min-height: 30px; }
+.guide-steps > li::before {
+  content: counter(guide-step); position: absolute; left: 0; top: 0;
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--green); color: #fff; font-weight: 700; font-size: .95rem;
+  display: grid; place-items: center;
+}
+
+.guide-tip {
+  background: #fff8e1; border-left: 5px solid var(--amber); border-radius: 12px;
+  padding: 12px 16px; margin: 16px 0; max-width: 72ch;
+}
+.guide-tip ul { margin: 0; }
+.guide-tip li:last-child { margin-bottom: 0; }
+
+.guide-figs {
+  display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+  margin: 18px -4px 22px; padding: 4px 4px 14px; -webkit-overflow-scrolling: touch;
+}
+.guide-figs figure { margin: 0; flex: 0 0 min(230px, 62%); scroll-snap-align: start; }
+.guide-figs img {
+  width: 100%; border-radius: 16px; background: #fff;
+  box-shadow: 0 6px 20px rgba(0,0,0,.15); border: 1px solid #d3e4e0;
+}
+.guide-figs figcaption { font-size: .9rem; color: var(--muted); margin-top: 8px; }
+@media (min-width: 760px) {
+  .guide-figs { display: grid; grid-template-columns: repeat(auto-fill, 240px); overflow: visible; margin: 18px 0 22px; padding: 0; }
+  .guide-figs figure { flex: none; }
+}
+
+.guide-back { margin: 18px 0 0; font-size: .92rem; }
+@media (max-width: 560px) {
+  .topbar nav a.guide-link { padding: 6px 8px; font-size: .88rem; }
+}
+@media (max-width: 380px) {
+  .topbar .wrap { gap: 6px; }
+  .topbar nav { gap: 2px; }
+  .topbar nav a { padding: 6px 7px; font-size: .84rem; }
+  .topbar .brand { font-size: 1rem; gap: 8px; }
+}
