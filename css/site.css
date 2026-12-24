@@ -111,6 +111,11 @@ section .intro { color: var(--muted); margin: 0 0 28px; max-width: 60ch; }
 .privacy .box h3 { margin: 0 0 6px; color: var(--green); }
 .privacy .box p { margin: 0; color: var(--muted); }
 
+/* Drive bölümünün son paragrafı; Ücretsiz ve Pro */
+.after-cards { color: var(--muted); margin: 24px 0 0; max-width: 72ch; }
+.plans-sec { background: var(--green-soft); }
+.plans-sec h2 { margin-bottom: 20px; }
+
 /* İstek ve şikâyetler */
 .feedback-sec { background: #fff; }
 .form-frame {
@@ -179,7 +184,7 @@ footer .copy { margin-top: 24px; color: #8fb5af; font-size: .88rem; }
 .guide-sec { padding: 36px 0 8px; border-top: 1px solid #d3e4e0; margin-top: 28px; }
 .guide-toc + .guide-sec { border-top: 0; margin-top: 0; }
 .guide-sec h2 { font-size: clamp(1.5rem, 4.5vw, 1.9rem); }
-.guide-sec h3 { font-size: 1.15rem; color: var(--green); margin: 26px 0 8px; }
+.guide-sec h3 { font-size: 1.15rem; color: var(--green); margin: 26px 0 8px; scroll-margin-top: 68px; }
 .guide-sec > p, .guide-sec > ul, .guide-sec > ol { max-width: 72ch; }
 .guide-sec ul, .guide-sec ol { padding-left: 1.4rem; }
 .guide-sec li { margin: 0 0 6px; }

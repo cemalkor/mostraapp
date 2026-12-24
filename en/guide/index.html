@@ -82,7 +82,7 @@
 <h2>Getting started</h2>
 <h3>First launch</h3>
 <p>The first time you open Mostra, a short in-app tour starts and points out the main buttons one by one. You can skip it. To see it again, open <strong>How to use</strong> in the side menu and tap <strong>Restart the guide</strong>.</p>
-<p>The app asks for location permission: it is needed to show your position on the map, to place points with GPS and to record routes. Your location stays on your phone. You do not need to create an account.</p>
+<p>The app asks for location permission: it is needed to show your position on the map, to place points with GPS and to record routes. Your location is not sent to the developer. You do not need to create an account.</p>
 
 <h3>Parts of the main screen</h3>
 <ul>
@@ -109,7 +109,7 @@
 <p>Tap the menu button at the top left.</p>
 <ul>
 <li><strong>Project:</strong> <strong>Projects</strong>, <strong>Folders</strong>, <strong>Labels</strong> (a switch that turns all names on the map on or off), <strong>Stereonet</strong>.</li>
-<li><strong>Data:</strong> <strong>Import</strong>, <strong>Export</strong>.</li>
+<li><strong>Data:</strong> <strong>Import</strong>, <strong>Export</strong>, <strong>Cloud backup</strong> (from version 0.5.17).</li>
 <li><strong>Map:</strong> <strong>Go to coordinate</strong>, <strong>Offline maps</strong>, <strong>Basemap sources</strong>, and the <strong>Offline only</strong> and <strong>Keep screen on</strong> switches.</li>
 <li>Further down: <strong>How to use</strong>, <strong>Feedback &amp; requests</strong>, <strong>Settings</strong>, <strong>About</strong>.</li>
 </ul>
@@ -117,7 +117,7 @@
 </section>
 <section id="projects" class="guide-sec">
 <h2>Projects</h2>
-<p>You can open a separate project for each field job. Projects are stored only on your phone. A project contains folders, items, measurements and photos.</p>
+<p>You can open a separate project for each field job. Projects are stored on your phone. A project contains folders, items, measurements and photos.</p>
 <h3>Creating a project</h3>
 <p class="guide-pro"><a class="guide-badge" href="#mostra-pro">Pro</a> From version 0.5.16, you can have up to 3 projects for free, and more with Mostra Pro; all your existing projects stay free, however many there are.</p>
 <ol class="guide-steps">
@@ -520,7 +520,7 @@
 </section>
 <section id="esri-key" class="guide-sec">
 <h2>Your own Esri key</h2>
-<p>Esri maps (imagery, streets, outdoor, hillshade) run on the app's own key; you do not have to do anything. If you like, you can open a free Esri account and enter your own key; map usage is then counted on your account. Esri's free tier includes 2 million map tiles a month, far more than one person needs in the field. Your key is stored only on this phone.</p>
+<p>Esri maps (imagery, streets, outdoor, hillshade) run on the app's own key; you do not have to do anything. If you like, you can open a free Esri account and enter your own key; map usage is then counted on your account. Esri's free tier includes 2 million map tiles a month, far more than one person needs in the field. Your key is stored on this phone; if you make a backup, it is included in it.</p>
 <aside class="guide-tip"><strong>Tip:</strong> These steps are easier on a computer. Send the key to yourself by e-mail or message and copy it on the phone. The steps follow Esri's Turkish interface as of November 2026; Esri's pages may have changed since.</aside>
 <h3>Opening the key window</h3>
 <ol class="guide-steps">
@@ -651,9 +651,9 @@
 </section>
 <section id="backup" class="guide-sec">
 <h2>Backup</h2>
-<p>If the phone is lost, broken or replaced, you can get your data back from a backup. Because your data lives only on your phone, regular backups matter.</p>
+<p>If the phone is lost, broken or replaced, you can get your data back from a backup. Because your data lives on your phone, regular backups matter.</p>
 <h3>Creating a backup</h3>
-<p class="guide-pro"><a class="guide-badge" href="#mostra-pro">Pro</a> From version 0.5.16, creating a backup is part of Mostra Pro; restoring from a backup is free.</p>
+<p class="guide-pro"><a class="guide-badge" href="#mostra-pro">Pro</a> From version 0.5.16, creating a backup is part of Mostra Pro; restoring from a backup is free. From version 0.5.17, <a href="#google-drive">backing up to Google Drive</a> is also part of Pro.</p>
 <ol class="guide-steps">
 <li>Open <strong>Settings</strong> from the menu.</li>
 <li>In the <strong>Backup</strong> section near the bottom, tap <strong>Create backup</strong>. Projects, folders, items, measurements, photos and icons are gathered in a single zip file.</li>
@@ -668,6 +668,15 @@
 <li>The date of the backup is shown and the app asks for confirmation. Restoring <strong>replaces the projects on this device</strong>.</li>
 <li>When it is done the app closes; open it again.</li>
 </ol>
+<h3 id="google-drive">Backing up to Google Drive</h3>
+<p class="guide-pro"><a class="guide-badge" href="#mostra-pro">Pro</a> From version 0.5.17, you can back up your projects to your own Google Drive. Making backups is part of Mostra Pro; restoring is free.</p>
+<ol class="guide-steps">
+<li>Open <strong>Cloud backup</strong> from the menu (<strong>Settings</strong> &gt; <strong>Cloud backup</strong> opens the same screen), tap <strong>Connect Google Drive</strong> and choose your account.</li>
+<li>The first backup starts right away. If there is no Wi-Fi, the screen says <em>Waiting for Wi-Fi</em>; the backup starts when Wi-Fi is available and the app is open.</li>
+<li>While <strong>Back up every day automatically</strong> is on, Mostra makes a backup when you open the app, about once a day and only on Wi-Fi. If you do not want to wait, tap <strong>Back up now</strong>; without Wi-Fi it asks before using mobile data.</li>
+<li>On a new phone, connect with the same account, tap <strong>Restore from cloud</strong> and choose the backup. Restoring is free; it <strong>replaces the projects on that phone</strong>.</li>
+</ol>
+<p>Backups are kept in the “Mostra” folder in your Drive. Do not change the files in it. The <a href="/en/#drive">home page</a> explains why Mostra asks for Google Drive access.</p>
 <aside class="guide-tip"><strong>Advice:</strong> Do not keep the backup only on the phone. Copy it to your computer, your e-mail or your own storage service so that it is not lost together with the phone. Make backing up a habit at the end of every field day and before you go out.</aside>
 <p class="guide-back"><a href="#top">↑ Back to top</a></p>
 </section>
@@ -689,7 +698,7 @@
   <li><strong>Magnetic declination</strong>: <em>Automatic</em> (WMM2025) or your own value.</li>
   </ul>
 </li>
-<li><strong>Backup</strong>: <strong>Create backup</strong>, <strong>Restore from backup</strong> (<a href="#backup">Backup</a>).</li>
+<li><strong>Backup</strong>: <strong>Create backup</strong>, <strong>Restore from backup</strong> and, from version 0.5.17, <strong>Cloud backup</strong> (<a href="#backup">Backup</a>).</li>
 <li><strong>About</strong>: the version, <strong>Map data and attributions</strong> and <strong>Open-source licences</strong>.</li>
 </ul>
 <div class="guide-figs"><figure><img src="/img/kilavuz/ayarlar.webp" alt="Settings screen: Language, Coordinate format, Browse cache limit, Offline only, Keep screen on, Notation and Magnetic declination" width="432" height="960" loading="lazy"><figcaption>Settings</figcaption></figure></div>
@@ -703,13 +712,14 @@
 <li><strong>Map export</strong>: saving and sharing the map as PNG, JPEG or PDF.</li>
 <li><a href="#stereonet"><strong>The stereonet</strong></a></li>
 <li><a href="#backup"><strong>Creating backups</strong></a></li>
+<li><a href="#google-drive"><strong>Backing up to Google Drive</strong></a> (from version 0.5.17)</li>
 <li><a href="#offline-maps"><strong>Downloading new offline areas</strong></a></li>
 <li><a href="#projects"><strong>Creating more than three projects</strong></a></li>
 </ul>
 <h3>What stays free</h3>
 <ul>
 <li>All your existing projects and the areas you have already downloaded.</li>
-<li>Restoring from a backup.</li>
+<li>Restoring from a backup (from a file or from Google Drive).</li>
 <li>Drawing, measuring strike and dip, photos, route recording, importing, and exporting your data (KMZ, QGIS package, Shapefile, DXF and others).</li>
 </ul>
 <h3>Subscribing and cancelling</h3>
@@ -772,7 +782,7 @@
         </ul>
       </div>
     </div>
-    <p class="copy">Developer: Cemal Kör · © 2026 Mostra</p>
+    <p class="copy">Developer: Cemal Kör · © 2026 Mostra<br>Google Play and Google Drive are trademarks of Google LLC.</p>
   </div>
 </footer>
 </body>
