@@ -167,6 +167,8 @@ footer .copy { margin-top: 24px; color: #8fb5af; font-size: .88rem; }
   max-width: 64ch; margin: 14px 0 0; padding: 12px 16px; border-radius: 12px;
   background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); color: #fff;
 }
+.guide-lead a { color: #fff; }
+.guide-hero .btn-play { margin-top: 14px; }
 .guide-body { padding-bottom: 40px; }
 #top { scroll-margin-top: 56px; }
 
@@ -182,7 +184,7 @@ footer .copy { margin-top: 24px; color: #8fb5af; font-size: .88rem; }
 .guide-toc a, .guide-sec a { color: #00695c; }
 
 .guide-sec { padding: 36px 0 8px; border-top: 1px solid #d3e4e0; margin-top: 28px; }
-.guide-toc + .guide-sec { border-top: 0; margin-top: 0; }
+.guide-toc + .guide-sec, .guide-body > .guide-sec:first-child { border-top: 0; margin-top: 0; }
 .guide-sec h2 { font-size: clamp(1.5rem, 4.5vw, 1.9rem); }
 .guide-sec h3 { font-size: 1.15rem; color: var(--green); margin: 26px 0 8px; scroll-margin-top: 68px; }
 .guide-sec > p, .guide-sec > ul, .guide-sec > ol { max-width: 72ch; }
